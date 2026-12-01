@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hockeyto-collab.github.io/slb.github.io/sitemap.xml

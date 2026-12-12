@@ -7,7 +7,7 @@
 <meta name="description" content="사단법인 시니어라이프의 디어 시니어. 손으로 쓴 편지, 오래 간직한 원고, 오늘 떠오른 기억을 모아 매거진과 인천의 모임에서 나눕니다.">
 <title>디어 시니어 | 사단법인 시니어라이프</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='11' r='8' fill='%23e78c40'/%3E%3Cpath d='M2 14Q18 15 24 28Q30 15 46 14V33Q32 35 24 44Q12 35 2 33Z' fill='%23175a56'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="design.css?v=4">
+<link rel="stylesheet" href="design.css?v=5">
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -41,7 +41,17 @@
    <a class="btn ivory" href="#about">디어 시니어 소개</a></div>
   </div></div>
  </section>
- <section class="wrap participate" id="join" aria-labelledby="choose">
+ <div id="join">
+ <section class="ds-path" id="ds-process" aria-labelledby="ds-process-title">
+  <div class="ds-path-inner"><h2 class="ds-path-question" id="ds-process-title">글을 쓰면 어떻게 되나요?</h2>
+  <ol class="ds-stages" role="list">
+   <li><span class="ds-index" aria-hidden="true">1</span><div><strong>내 이야기 쓰기</strong><p>임시 저장한 글은 이 기기의 <span>‘내 책장’에만 남습니다.</span></p></div></li>
+   <li><span class="ds-index" aria-hidden="true">2</span><div><strong>편집자에게 보내기</strong><p>‘보내기’를 누른 뒤 <span>접수번호를 확인하세요.</span></p></div></li>
+   <li><span class="ds-index" aria-hidden="true">3</span><div><strong>함께 확인하기</strong><p>게재 전 편집자가 연락해 <span>글과 사진, 이름을 함께 정합니다.</span></p></div></li>
+   <li><span class="ds-index" aria-hidden="true">4</span><div><strong>매거진과 모임</strong><p>글쓴이가 동의한 이야기만 <span>매거진과 인천 모임에서 나눕니다.</span></p></div></li>
+  </ol></div>
+ </section>
+ <section class="wrap participate" id="write" aria-labelledby="choose">
   <h2 id="choose">내 이야기 쓰기</h2>
   <p class="mainSub">일기나 편지, 사진 한 장에 덧붙인 글도 좋아요. 주제와 형식은 자유입니다.</p>
   <p class="storyLength"><strong>한 편에 A4 3장 이내</strong><span>직접 쓸 때는 공백 포함 4,500자 이내</span></p>
@@ -53,8 +63,9 @@
   <div class="questionStrip"><button class="link" id="pickTopic">마중물 질문 고르기</button><button class="link" id="speakStart">말로 글쓰기</button><button class="link" id="helpMail">편집자에게 문의</button></div>
   <div class="shelfArea"><div><h3>내 책장</h3><p class="hint" id="shelfHint">이 브라우저에 임시 저장한 글을 이어 쓸 수 있습니다.</p></div>
    <button class="btn ivory small" id="shelfOpen">책장 열기</button></div>
-  <p class="notice">임시 저장은 나만 볼 수 있습니다. <strong>‘편집자에게 보내기’</strong>를 선택해 전송하면 글과 첨부파일이 함께 접수됩니다.</p>
+  <p class="notice">저장한 글을 보내려면 ‘내 책장’에서 <strong>‘편집자에게 보내기’</strong>를 누르세요. 글과 첨부파일이 함께 전달됩니다.</p>
  </section>
+ </div>
  <section id="neighbors" class="neighborArea"><div class="wrap">
   <div class="eyebrow">이야기 공동체</div><h2>누군가의 기억에 내 마음을 보탭니다.</h2>
   <p class="introSmall">먼저 읽어 볼 수 있는 예시 세 편입니다. 마음에 닿은 글에 ‘공감해요’를 눌러 주세요.</p>
@@ -98,7 +109,7 @@
   <button class="btn primary" data-write="text"><svg class="i"><use href="#pencil"/></svg>내 이야기 쓰기</button></div>
   <ol class="timeline">
    <li><h3>원고 접수</h3><p>글을 쓰거나 파일과 사진을 첨부하세요. ‘편집자에게 보내기’를 누르고 전송을 확인하면 접수번호가 나옵니다.</p></li>
-   <li><h3>편집과 확인</h3><p>편집진이 원고를 읽고 게재할 글의 필자와 내용, 필명, 사진 공개 범위를 상의합니다.</p></li>
+   <li><h3>편집과 확인</h3><p>편집자가 글을 읽고 매거진에 소개하고 싶은 글의 필자에게 연락합니다. 글과 이름, 사진을 어디까지 공개할지 함께 정합니다.</p></li>
    <li><h3>매거진 발행</h3><p>짧은 웹툰이나 요약으로 이야기를 열고 원문을 싣습니다. 웰다잉, 라이프 디자인, 시니어 트렌드 관점의 글이나 사연에 맞춰 만든 AI 음악, LP 선곡도 곁들일 예정입니다.</p></li>
    <li><h3>독자와의 만남</h3><p>발행 후에는 필진과 독자가 모여 글을 읽고, 음악을 듣고, 각자의 삶을 이야기합니다.</p></li>
   </ol>
@@ -135,7 +146,7 @@
 <dialog id="editor" aria-labelledby="edTitle">
  <div class="popTop"><h2 id="edTitle">내 이야기 쓰기</h2><button class="square exit" id="edClose" aria-label="원고 닫기"><svg class="i"><use href="#close"/></svg></button></div>
  <div class="editorBody">
-  <p class="status" id="draftTip"><strong>한두 줄도 좋습니다. 주제와 형식은 자유입니다.</strong><br>한 편에 A4 3장 이내로, 직접 쓸 때는 공백 포함 4,500자 이내로 부탁드립니다.</p>
+  <p class="status" id="draftTip"><strong>한두 줄도 좋습니다. 주제와 형식은 자유입니다.</strong><br>A4 3장 이내 · 직접 쓸 때는 공백 포함 4,500자 이내<br>보내신 글은 글쓴이의 동의 없이 공개하지 않습니다.</p>
   <div class="choice" aria-label="원고 준비 방법">
    <button data-mode="text" aria-pressed="true"><svg class="i"><use href="#pencil"/></svg>직접 쓰기</button>
    <button data-mode="file" aria-pressed="false"><svg class="i"><use href="#page"/></svg>파일 첨부</button>

@@ -299,3 +299,12 @@ nav{gap:clamp(19px,2.25vw,33px);margin-left:0}
 #popBody .popActions{gap:10px}#popBody .check small{display:block;color:#4e5f5e;font-size:.95rem;font-weight:400}
 .shelfArea button{border:1px solid #55746b}
 #editor .bar>div{gap:.5rem}
+
+.storyLength{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.22rem 1rem;color:#20534d;line-height:1.6;font-size:1.06rem;margin-top:.65rem;text-align:center}
+.storyLength span{padding-left:1rem;border-left:1px solid #9eb8af}
+#editor .storyCount{flex-wrap:wrap;gap:.15rem .75rem;margin-top:.55rem}
+#editor #count{font-size:1.06rem;font-weight:700;color:#14544d;font-variant-numeric:tabular-nums;margin-left:auto}
+#editor #count.over,#editor #lengthNote{color:#943b1b}
+#editor #lengthNote{font-size:1rem;line-height:1.6}
+#editor #lengthNote:not(:empty){padding:.6rem .9rem;background:#fff1e7;border-radius:8px;margin-top:.6rem}
+@media(max-width:630px){.storyLength{display:block;font-size:1rem}.storyLength span{display:block;border:none;padding:0}.participate .mainSub{font-size:1.04rem;text-wrap:pretty}}

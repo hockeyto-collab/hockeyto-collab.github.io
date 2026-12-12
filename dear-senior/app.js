@@ -29,7 +29,7 @@ function menu(on){$('toggle').setAttribute('aria-expanded',on);$('toggle').setAt
 $('toggle').onclick=()=>menu(!$('nav').classList.contains('open'));
 document.addEventListener('click',e=>{if(!e.target.closest('#toggle'))menu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape' && $('nav').classList.contains('open')){menu(false);$('toggle').focus()}});
-$('useMail').onclick=()=>{if(validateDraft())window.prepareLetter(data())};
+$('useMail').onclick=()=>{if(validateDraft(true))window.prepareLetter(data())};
 $('askMail').onclick=$('helpMail').onclick=()=>window.prepareLetter();
 $('speakStart').onclick=()=>{openEditor('text');$('dictate').scrollIntoView({block:'center'});$('dictate').click()};
 function privacy(){startPop('원고와 개인정보 안내');
@@ -42,7 +42,7 @@ $('seeSample').onclick=()=>{
  actions(btn('내 이야기 쓰기',()=>{pop.close();openEditor('text')},'btn primary'),btn('닫기',()=>pop.close()))};
 function inspire(){
  startPop('마중물 질문을 골라 보세요');pb.append(el('p','마음에 닿는 질문을 고르면 첫 문장을 넣어 드립니다. 편한 말투로 고쳐 보세요.'));
- for(const [q,prompt] of [['처음 번 돈으로 무엇을 하셨나요?','첫 월급을 받던 날, 나는 제일 먼저'],['오래도록 간직한 물건에 어떤 사연이 있나요?','아직도 내 서랍 한쪽에는'],['누구에게서 들은 말이 오래 기억에 남나요?','그날 내게 건넨 한마디는'],['나이 들어 새로 해 본 일은 무엇인가요?','내 나이에 처음 해 본 일이 있다.'],['어릴 적 우리 동네에선 어떤 냄새가 났나요?','그 골목에 들어서면 늘']]){
+ for(const [q,prompt] of [['오늘 웃음이 났던 순간이 있나요?','오늘 나도 모르게 웃음이 난 건'],['요즘 어떤 일에 푹 빠져 계세요?','요즘 나는 시간만 나면'],['처음 번 돈으로 무엇을 하셨나요?','첫 월급을 받던 날, 나는 제일 먼저'],['오래도록 간직한 물건에 어떤 사연이 있나요?','아직도 내 서랍 한쪽에는'],['누구에게서 들은 말이 오래 기억에 남나요?','그날 내게 건넨 한마디는'],['나이 들어 새로 해 본 일은 무엇인가요?','내 나이에 처음 해 본 일이 있다.'],['어릴 적 우리 동네에선 어떤 냄새가 났나요?','그 골목에 들어서면 늘']]){
   const b=btn(q,()=>{pop.close();if(!ed.open)openEditor('text');setMode('text');$('text').value+=($('text').value.trim()?'\n\n':'')+prompt+' ';change();$('text').focus();$('text').scrollIntoView({block:'center'})},'topic');
   b.append(el('span',prompt+' …'));pb.append(b)
  }
@@ -67,7 +67,16 @@ refresh();
 function data(){return {...Object.fromEntries(fields.map(f=>[f,$(f).value])),files:[...files]}}
 function titleFor(d){return d.title.trim()||d.text.trim().split('\n')[0].slice(0,42)||d.files[0]?.name||'제목 없는 원고'}
 function hasContent(){return $('text').value.trim()||$('photoText').value.trim()||files.length}
-function change(){dirty=true;receipt='';submissionID='';$('send').textContent='편집자에게 보내기';message('');$('count').textContent=Array.from($('text').value).length.toLocaleString('ko-KR')+'자'}
+const maxStory=4500;
+function storySize(){return Array.from($('text').value).length+Array.from($('photoText').value).length}
+function countLabel(n){return n.toLocaleString('ko-KR')+' / '+maxStory.toLocaleString('ko-KR')+'자'}
+function shortenBy(n){return '보내기 전에 '+(n-maxStory).toLocaleString('ko-KR')+'자만 줄여 주세요. 지금 쓴 글은 그대로 임시 저장할 수 있습니다.'}
+function updateCount(){
+ const n=storySize(),over=n>maxStory;
+ $('count').textContent=countLabel(n);$('count').classList.toggle('over',over);
+ $('lengthNote').textContent=over?shortenBy(n):'';
+}
+function change(){dirty=true;receipt='';submissionID='';$('send').textContent='편집자에게 보내기';message('');updateCount()}
 fields.forEach(k=>$(k).addEventListener('input',change));
 window.addEventListener('beforeunload',e=>{if(dirty||sending){e.preventDefault();e.returnValue=''}});
 async function showMine(){
@@ -97,7 +106,7 @@ function setMode(value){
 function reset(d){
  dirty=false;savedCopy=d||null;receipt=d?.receipt||'';$('send').textContent=receipt?'접수번호 확인':'편집자에게 보내기';hasOCR=!!d?.photoText;currentID=d?.id||uid();submissionID=d?.submissionID||'';files=d?.files||[];
  fields.forEach(f=>$(f).value=d?.[f]||'');$('transcription').hidden=!hasOCR;
- $('count').textContent=Array.from($('text').value).length.toLocaleString('ko-KR')+'자';
+ updateCount();
  $('fileError').hidden=true;message('');renderFiles()
 }
 function openEditor(m='text',row){reset(row);setMode(m);ed.showModal();ed.scrollTop=0}
@@ -154,7 +163,7 @@ function renderFiles(){
 }
 $('inspect').onclick=()=>{
  const d=data();if(!hasContent())return message('미리 볼 글이나 첨부파일이 없습니다.',true);
- startPop('원고 미리보기');pb.append(el('h3',titleFor(d),'sample'));if(d.byline)pb.append(el('div',d.byline,'hint'));
+ startPop('원고 미리보기');if(storySize())pb.append(el('p','입력한 본문 · 공백 포함 '+countLabel(storySize()),'hint'));pb.append(el('h3',titleFor(d),'sample'));if(d.byline)pb.append(el('div',d.byline,'hint'));
  if(d.text)pb.append(el('p',d.text,'sampleText'));if(d.photoText)pb.append(el('p',d.photoText));
  for(const f of files){if(isPhoto(f)){const img=el('img',null,'viewPhoto');img.src=source(f);img.alt=f.name;pb.append(img)}pb.append(el('p',f.name,'hint'))}
  actions(btn('수정하기',()=>pop.close()))
@@ -170,9 +179,10 @@ $('export').onclick=async()=>{
 };
 function busy(on){sending=on;ed.querySelector('.editorBody').inert=on;all('#editor .bar button, #edClose').forEach(b=>b.disabled=on)}
 function newSubmission(){return String(9999999999999-Date.now()).padStart(13,'0')+'-'+Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('')}
-function validateDraft(){
+function validateDraft(forSending=false){
  function issue(field,m){message(m,true);const target=$(field);target.focus();target.scrollIntoView({block:'center'});return false}
  if(!hasContent())return issue('text','글을 쓰거나 문서 또는 사진을 한 개 이상 넣어 주세요.');
+ if(forSending&&storySize()>maxStory)return issue($('text').value?'text':'photoText',shortenBy(storySize()));
  const n=$('realName').value.trim(),c=$('contact').value.trim();
  if(!/^[\p{L}\p{M}][\p{L}\p{M} .‘’'·-]{0,59}$/u.test(n))return issue('realName','작성자 본인의 실명을 입력해 주세요.');
  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c)&&!/^\+?\d{8,15}$/.test(c.replace(/[() .-]/g,'')))return issue('contact','전화번호나 이메일 중 한 가지를 정확히 입력해 주세요.');
@@ -186,11 +196,11 @@ function markReceived(ref,wasSaved,requestInfo){
 function openDelivery(){
  if(sending)return;
  if(receipt){markReceived(receipt,!!savedCopy,savedCopy?.memberInterest);return}
- if(!validateDraft())return;
+ if(!validateDraft(true))return;
  const d=data();d.title=Array.from(titleFor(d)).slice(0,130).join('');
  if(!api.canSend){window.prepareLetter(d);return}
  startPop('편집자에게 보내기');const summary=el('div',null,'sendSummary');
- summary.append(el('strong',d.title),el('span',d.realName+' · '+d.contact),el('span','본문 '+Array.from(d.text+d.photoText).length.toLocaleString('ko-KR')+'자 · 첨부파일 '+d.files.length+'개'));
+ summary.append(el('strong',d.title),el('span',d.realName+' · '+d.contact),el('span',(storySize()?'본문 '+countLabel(storySize())+' · ':'')+'첨부파일 '+d.files.length+'개'));
  pb.append(summary);
  if(d.files.length){const ul=el('ol',null,'sendFiles');d.files.forEach(f=>ul.append(el('li',f.name)));pb.append(ul)}
  pb.append(el('p','실명과 연락처는 편집자만 확인합니다. 글과 파일은 전송 후에도 비공개입니다.','policySummary'));
@@ -213,7 +223,7 @@ function openDelivery(){
   let ref;
   try{ref=await api.submit(d,submissionID,true)}
   catch(e){
-    const notices={'413':'첨부파일을 줄이거나 나눠서 보내 주세요.','429':'잠시 후 다시 시도해 주세요.','400':'원고와 연락처, 파일 이름을 확인해 주세요.'};
+    const notices={'422':'입력한 본문을 공백 포함 4,500자 이내로 줄여 주세요.','413':'첨부파일을 줄이거나 나눠서 보내 주세요.','429':'잠시 후 다시 시도해 주세요.','400':'원고와 연락처, 파일 이름을 확인해 주세요.'};
     alert.hidden=false;alert.textContent=notices[e.message]||'접수 결과를 확인하지 못했습니다. 원고는 그대로 있습니다. 같은 원고로 다시 시도하거나 이메일을 이용하세요.';ok.textContent='다시 보내기'
   }finally{
    busy(false);pop.oncancel=null;pop.onclick=prev;for(const b of [ok,back,email,member,agree,pop.querySelector('[data-close]')])b.disabled=false

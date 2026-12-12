@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fffefa">
+<meta name="description" content="사단법인 시니어라이프의 디어 시니어. 손으로 쓴 편지, 오래 간직한 원고, 오늘 떠오른 기억을 모아 매거진과 인천의 모임에서 나눕니다.">
+<title>디어 시니어 | 사단법인 시니어라이프</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='11' r='8' fill='%23e78c40'/%3E%3Cpath d='M2 14Q18 15 24 28Q30 15 46 14V33Q32 35 24 44Q12 35 2 33Z' fill='%23175a56'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="design.css">
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="mark" viewBox="0 0 60 54"><circle cx="30" cy="12" r="9" fill="#e6853d"/><g fill="currentColor"><path d="M6 10c13 2 23 10 23 23v10C22 32 16 28 6 25Z"/><path d="M54 10C41 12 31 20 31 33v10c7-11 13-15 23-18Z"/><path d="M1 28q18 3 27 20C16 40 8 40 1 40Z"/><path d="M59 28Q41 31 32 48c12-8 20-8 27-8Z"/></g></symbol>
+ <symbol id="pencil" viewBox="0 0 24 24"><path d="M15 5 19 9M4 20l5-1L21 7a2 2 0 0 0 0-3l-1-1a2 2 0 0 0-3 0L5 15zM13 21h9"/></symbol>
+ <symbol id="folder" viewBox="0 0 24 24"><path d="M2.5 18V6a2 2 0 0 1 2-2h5l2.5 3h7.5a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2ZM3 11h18"/></symbol>
+ <symbol id="book" viewBox="0 0 24 24"><path d="M12 7Q8 4 2 5v14q6-1 10 2 4-3 10-2V5q-6-1-10 2v14"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+ <symbol id="menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+ <symbol id="photo" viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+ <symbol id="page" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 12h8M8 16h6"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+ <symbol id="saveIcon" viewBox="0 0 24 24"><path d="M4 3h12l5 5v13H3V3zM8 3v6h8V3M8 21v-7h8v7"/></symbol>
+</svg>
+<a class="skip" href="#main">본문 바로가기</a>
+<header id="top"><div class="wrap mast">
+ <a class="brand" href="#top" aria-label="디어 시니어 첫 화면"><svg aria-hidden="true"><use href="#mark"/></svg><span>디어 시니어<small>사단법인 시니어라이프</small></span></a>
+ <nav id="nav" aria-label="주 메뉴"><a href="#about">사업 소개</a><a href="#join">참여 방법</a><a href="#magazine">매거진</a><a href="#meetings">모임과 행사</a></nav>
+ <div class="tools"><button class="zoom" aria-pressed="false" id="zoom"><b>가<sup>+</sup></b><span>글자 크게</span></button>
+ <button class="mine" id="mine"><svg class="i" aria-hidden="true"><use href="#folder"/></svg>내 원고<span id="hasDraft" hidden></span></button>
+ <button class="square" id="toggle" type="button" aria-label="메뉴 열기" aria-controls="nav" aria-expanded="false"><svg class="i"><use href="#menu"/></svg></button></div>
+</div></header>
+<main id="main">
+ <section class="hero" aria-labelledby="headline">
+  <img class="painting" alt="바다가 내려다보이는 테라스에서 손으로 이야기를 적는 여성의 수채화" src="media/coast.webp" fetchpriority="high">
+  <div class="wrap heroWrap"><div class="lead">
+   <div class="script" lang="en">Dear Senior<svg viewBox="0 0 66 16" aria-hidden="true"><path d="M2 10Q30 3 63 7M13 14Q33 8 58 9"/></svg></div>
+   <h1 id="headline">당신의 이야기를<br>들려주세요<span>.</span></h1>
+   <p>마음에 오래 간직해 온 이야기를<br>매거진에 담고, 모임에서 함께 나눕니다.</p>
+   <div class="cta"><button class="btn primary" data-write="text"><svg class="i" aria-hidden="true"><use href="#pencil"/></svg>내 이야기 쓰기</button>
+   <a class="btn ivory" href="#join">참여 방법 보기</a></div>
+  </div></div>
+ </section>
+ <section class="wrap participate" id="join" aria-labelledby="choose">
+  <h2 id="choose">어떤 방법으로 남기시겠어요?</h2>
+  <div class="methods">
+   <button data-write="text"><span class="art journal"></span><span><strong>직접 쓰기</strong><span>떠오른 이야기를<br>여기에 바로 써 보세요.</span></span></button>
+   <button data-write="file"><span class="art docs"></span><span><strong>파일 첨부하기</strong><span>미리 써 둔 한글, 워드,<br>PDF 원고를 올려 보세요.</span></span></button>
+   <button data-write="photo"><span class="art photos"></span><span><strong>사진으로 올리기</strong><span>손글씨를 찍거나<br>앨범에서 골라 주세요.</span></span></button>
+  </div>
+  <p class="notice localOnly">정식 접수 전입니다. 지금은 내 기기에 원고를 저장하고 이어 쓸 수 있습니다.</p>
+ </section>
+ <section class="storyArea" id="about">
+  <div class="wrap storySplit">
+   <div class="storyText">
+   <div class="eyebrow">디어 시니어 소개</div>
+   <h2>누구나 한 편쯤,<br>들려주고 싶은 이야기가 있습니다.</h2>
+   <p>첫 월급으로 산 빨간 내복, 아버지의 낡은 수첩, 예순이 넘어 처음 혼자 떠난 여행. 같은 시절을 살았어도 한 사람 한 사람이 기억하는 풍경은 다릅니다.</p>
+   <p>사단법인 시니어라이프는 2027년 주력 사업으로 ‘디어 시니어’(가칭)를 준비합니다. 시니어가 자신의 말로 삶을 기록하고, 그 이야기를 읽은 이들이 글과 음악으로 답합니다.</p>
+   <p>글을 처음 쓰는 분도 환영합니다. 잊고 싶지 않은 하루를 한 문단으로 들려주셔도 좋습니다.</p>
+   <div class="readingLinks"><button class="lineLink" id="inspire"><svg class="i"><use href="#pencil"/></svg>첫 문장이 떠오르지 않는다면</button>
+   <a class="lineLink" href="https://hockeyto-collab.github.io/slb.github.io/publication.html#senior-life-research"><svg class="i" aria-hidden="true"><use href="#book"/></svg>라이프 디자인 연구 살펴보기</a></div>
+   </div>
+   <div class="feature">
+    <article class="paperBook">
+     <div class="coverTop"><small>시니어라이프</small><em lang="en">Dear Senior</em></div>
+     <div class="coverName">디어 시니어</div>
+     <div class="coverPic"></div>
+     <div class="caption">처음 혼자 떠난 바다</div>
+     <div class="coverFoot">삶을 기록하는 매거진</div>
+    </article>
+    <button class="btn ivory" id="seeSample"><svg class="i"><use href="#book"/></svg>예시 원고 읽기</button>
+   </div>
+  </div>
+ </section>
+ <section id="magazine" class="wrap magazine">
+  <div><div class="eyebrow">매거진 발행 계획</div><h2>보내 주신 글은<br>이렇게 이어집니다.</h2>
+  <p>홈페이지에 글을 올리면 어떤 과정을 거쳐 독자와 만날까요?</p>
+  <button class="btn primary" data-write="text"><svg class="i"><use href="#pencil"/></svg>원고 작성하기</button></div>
+  <ol class="timeline">
+   <li><h3>원고 접수</h3><p>글을 쓰거나 원고 파일, 손글씨 사진을 첨부합니다. 글과 사진을 함께 담아도 좋습니다.</p></li>
+   <li><h3>편집과 확인</h3><p>편집진이 원고를 읽고 게재할 글의 필자와 내용, 필명, 사진 공개 범위를 상의합니다.</p></li>
+   <li><h3>매거진 발행</h3><p>짧은 웹툰이나 요약으로 이야기를 열고 원문을 싣습니다. 웰다잉, 라이프 디자인, 시니어 트렌드 관점의 글이나 사연에 맞춰 만든 AI 음악, LP 선곡도 곁들일 예정입니다.</p></li>
+   <li><h3>독자와의 만남</h3><p>발행 후에는 필진과 독자가 모여 글을 읽고, 음악을 듣고, 각자의 삶을 이야기합니다.</p></li>
+  </ol>
+ </section>
+ <section id="meetings" class="events">
+ <div class="wrap eventRow"><div class="cafe"><img alt="햇빛이 비치는 LP카페의 턴테이블과 커피잔을 그린 수채화" src="media/cafe.webp" loading="lazy"></div>
+ <div><div class="eyebrow">사단법인 시니어라이프</div>
+ <h2>2027년 모임과 행사</h2>
+ <p>기존 강의는 지금까지의 방식으로 이어갑니다. 3월부터는 ‘디어 시니어’와 병행할 계획입니다.</p>
+ <h3>월례 모임 <small>잠정 일정</small></h3>
+ <p>매월 둘째 주 또는 셋째 주 월요일 오후 1시. 한 달에 한 번, 줌과 인천역 인근 대면 모임을 번갈아 엽니다. 초기에는 매거진을 함께 기획합니다.</p>
+ <h3>신포동 LP카페 세미나 <small>기획 중</small></h3>
+ <p>매거진 발행 후 인천 신포동에서 필진의 발표와 독자 대화를 진행할 예정입니다. 생중계와 공공·민간기관 제휴도 검토합니다.</p>
+ </div></div>
+ </section>
+ <section class="wrap faq" id="faq"><h2>자주 묻는 질문</h2>
+ <details><summary>회원이나 작가가 아니어도 참여할 수 있나요?</summary><p>네. 자기 이야기를 남기고 싶은 분이라면 누구나 참여할 수 있습니다. 길이나 형식에 얽매이지 않고 편지, 일기, 회고록 등 편한 방식으로 적어 주세요.</p></details>
+ <details><summary>손글씨 사진은 어떻게 준비하나요?</summary><p>글이 있는 종이를 평평하게 두고 밝은 곳에서 한 장씩, 위에서 수직으로 찍어 주세요. 모서리가 모두 보이고 글씨가 선명한지 확인한 다음 읽을 순서대로 올려 주세요. <span class="localOcr">현재는 사진 원본만 저장할 수 있으며 자동 글자 인식은 준비 중입니다.</span></p></details>
+ <details><summary>어떤 파일을 첨부할 수 있나요?</summary><p>한글(HWP·HWPX), 워드(DOC·DOCX), PDF, TXT와 사진(JPG·PNG·WebP·HEIC·HEIF)을 지원합니다. 한 원고에 총 10개, 합계 60MB까지 첨부할 수 있습니다. 사진에서 다른 사람의 개인정보는 미리 가려 주세요.</p></details>
+ <details><summary>내 원고는 어디에 저장되나요?</summary><p>‘임시 저장’을 누르면 이 기기의 현재 브라우저에만 저장됩니다. 공용 기기에서는 원고를 남겨 두지 마세요. 브라우저 데이터를 지우면 원고도 사라집니다. ‘내려받기’로 별도 사본을 보관하세요. <span class="localOnly">현재는 편집진에게 전달되지 않습니다.</span></p></details>
+ <details><summary>원고를 보내면 바로 공개되나요?</summary><p>게재 전에 필자와 상의하는 방식으로 준비하고 있습니다. 이름 대신 필명을 쓸 수 있고, 세미나와 방송 참여 여부도 별도로 정합니다. 다른 사람의 글이나 사진을 사용할 때는 먼저 허락을 받아 주세요.</p></details>
+ </section>
+</main>
+<footer><div class="wrap foot">
+ <div><div class="brand"><svg aria-hidden="true"><use href="#mark"/></svg>디어 시니어</div><p>사단법인 시니어라이프</p></div>
+ <div class="footActions"><a href="https://hockeyto-collab.github.io/slb.github.io/">시니어라이프비즈니스 홈페이지</a><a href="#faq">자주 묻는 질문</a><button id="privacyBtn">원고와 개인정보 안내</button><a href="#top">맨 위로</a></div>
+</div></footer>
+<dialog id="popup" aria-labelledby="popTitle"><div class="popTop"><h2 id="popTitle"></h2><button class="square exit" aria-label="닫기" data-close><svg class="i"><use href="#close"/></svg></button></div><div class="popBody" id="popBody"></div></dialog>
+<dialog id="editor" aria-labelledby="edTitle">
+ <div class="popTop"><h2 id="edTitle">내 이야기 쓰기</h2><button class="square exit" id="edClose" aria-label="원고 닫기"><svg class="i"><use href="#close"/></svg></button></div>
+ <div class="editorBody">
+  <p class="status localOnly">지금은 내 기기에만 저장됩니다. 아직 편집진에게는 전송되지 않습니다.</p>
+  <div class="choice" aria-label="원고 준비 방법">
+   <button data-mode="text" aria-pressed="true"><svg class="i"><use href="#pencil"/></svg>직접 쓰기</button>
+   <button data-mode="file" aria-pressed="false"><svg class="i"><use href="#page"/></svg>파일 첨부</button>
+   <button data-mode="photo" aria-pressed="false"><svg class="i"><use href="#photo"/></svg>사진 올리기</button>
+  </div>
+  <section id="source" hidden>
+   <div id="fileSelect" hidden>
+     <button class="btn primary" id="filePick"><svg class="i"><use href="#folder"/></svg>문서 파일 선택</button>
+     <p>한글(HWP·HWPX), 워드(DOC·DOCX), PDF, TXT</p>
+   </div>
+   <div id="photoSelect" hidden>
+     <div class="photoAct"><button class="btn primary" id="take"><svg class="i"><use href="#photo"/></svg>사진 찍기</button><button class="btn ivory" id="album">사진 선택</button></div>
+     <p>글씨가 선명하게 보이도록 한 장씩 찍어 주세요.<br>JPG, PNG, WebP, HEIC, HEIF</p>
+     <p class="localOcr">사진을 원본으로 보관합니다. 자동 글자 인식은 준비 중입니다.</p>
+   </div>
+   <p class="limits">첨부는 최대 10개, 합계 60MB까지 가능합니다.</p>
+  </section>
+  <input type="file" id="fileInput" multiple accept=".hwp,.hwpx,.doc,.docx,.pdf,.txt" hidden>
+  <input type="file" id="camera" accept="image/*" capture="environment" hidden>
+  <input type="file" id="photos" multiple accept="image/jpeg,image/png,image/webp,image/heic,image/heif,.heic,.heif" hidden>
+  <div id="attached" hidden><div class="labelRow"><strong id="fileCount"></strong><span class="hint">읽을 순서로 정리하세요.</span></div>
+   <ol id="files"></ol><button class="btn ivory small" id="ocrAction" hidden>사진에서 글자 읽기</button></div>
+  <p class="error" id="fileError" role="alert" hidden></p>
+  <div class="field"><label for="title">제목</label><input maxlength="130" id="title" placeholder="어떤 이야기를 들려주실 건가요?"></div>
+  <div class="field"><div class="labelRow"><label for="text" id="bodyLabel">나의 이야기</label><button id="hint" class="link">글감 보기</button></div>
+   <textarea rows="7" id="text" placeholder="그날의 풍경이나 기억에 남는 한마디부터 적어 보세요."></textarea>
+   <div class="labelRow"><span class="hint">파일이나 사진만으로도 원고를 만들 수 있습니다.</span><span class="hint" id="count">0자</span></div>
+  </div>
+  <div id="transcription" class="field" hidden><label for="photoText">사진에서 읽은 글</label><p class="hint">원본과 비교한 뒤 잘못 읽은 부분을 고쳐 주세요.</p><textarea id="photoText" rows="6"></textarea></div>
+  <div class="field"><label for="byline">필명 <small>선택 사항</small></label><input id="byline" maxlength="50" autocomplete="off" placeholder="글에 싣고 싶은 이름"></div>
+  <div id="sendFields" hidden>
+   <div class="field"><label for="contact">연락받을 이메일 또는 전화번호</label><input maxlength="150" id="contact" autocomplete="off"></div>
+   <label class="check"><input type="checkbox" id="consent"><span><button type="button" class="link" id="policy">원고 접수 및 개인정보 안내</button>를 읽었으며, 원고 검토와 연락을 위한 정보 수집에 동의합니다.</span></label>
+  </div>
+  <p class="hint">다른 사람의 실명이나 연락처 등 민감한 정보는 지워 주세요.</p>
+  <div class="innerBottom"><button class="link" id="inspect">원고 미리보기</button><button class="link danger" id="clear">원고 비우기</button></div>
+ </div>
+ <div class="bar"><p role="status" id="feedback" hidden></p>
+  <div><button id="save" class="btn primary"><svg class="i"><use href="#saveIcon"/></svg>임시 저장</button><button id="export" class="btn ivory">내려받기</button><button id="send" class="btn primary" hidden>원고 접수하기</button></div>
+ </div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script src="api.js"></script>
+<script src="draft-pack.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

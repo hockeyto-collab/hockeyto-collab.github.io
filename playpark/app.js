@@ -83,15 +83,16 @@ if(slides.length){
  }
  A('[data-filter]').forEach(b=>b.onclick=()=>{active=b.dataset.filter;expanded=false;draw()});
  Q('#expand').onclick=()=>{expanded=!expanded;draw();if(!expanded)Q('#stories').scrollIntoView()};draw();
- function reveal(){let id=location.hash.slice(1);if(/^event-[0-2]$/.test(id)){let t=$id(id);t.open=true;t.scrollIntoView({block:'start'})}}
+ function reveal(){let id=location.hash.slice(1);if(/^event-\d+$/.test(id)&&$id(id)){let t=$id(id);t.open=true;t.scrollIntoView({block:'start'})}}
  window.addEventListener('hashchange',reveal);window.addEventListener('load',reveal);reveal();
 }
 const issueURL=document.body.dataset.home;
 A('.copyhome').forEach(b=>b.onclick=()=>{b.closest('dialog')?.close();clip(issueURL,'매거진 링크를 복사했습니다. 카톡이나 밴드에 붙여 넣으세요.')});
 A('[data-share]').forEach(b=>b.onclick=async()=>{
  const url=b.dataset.share?issueURL:Q('link[rel=canonical]').href;
- const title=b.dataset.share?'플레이파크 매거진 12월 창간호 · 한 달에 한 번, 더파인에서':document.title;
- if(navigator.share)try{await navigator.share({title,url});return}catch(er){if(er.name==='AbortError')return}
+ const title=b.dataset.share?'플레이파크 매거진 12월 창간호 · 둘 다 61타, 왜 한 사람만 우승했을까?':document.title;
+ const message=b.dataset.share?'영하 8도에 모인 145명. 평창파크골프클럽의 61타 승부와 국밥 이야기.':document.body.dataset.story==='seosan'?'이 뒷모습, 누군지 아시겠어요? 우리 구장이 표지에 실렸습니다.':document.body.dataset.story==='club'?'우리 동호회는 동타가 나오면 어떻게 하나요? 평창과 대구 수성의 월례대회 이야기입니다.':'';
+ if(navigator.share)try{await navigator.share({title,url,...(message?{text:message}:{})});return}catch(er){if(er.name==='AbortError')return}
  await clip(url,'링크를 복사했습니다. 카톡이나 밴드에 붙여 넣으세요.');
 });
 const cached=new Map();
@@ -128,7 +129,7 @@ const toonAddress=new URL('toon.html',issueURL).href;
 A('[data-toon-share],body[data-story="toon"] [data-share]').forEach(button=>{
  button.onclick=async()=>{
   const title='플레이파크 매거진 12월 창간호 · 평창파크골프클럽 특집';
-  if(navigator.share)try{await navigator.share({title,url:toonAddress});return}catch(e){if(e.name==='AbortError')return}
+  if(navigator.share)try{await navigator.share({title,text:'둘 다 61타, 우승은 누구에게? 국밥은 공동 1등! 플레이파크 매거진 창간호 · 평창 특집 네 컷',url:toonAddress});return}catch(e){if(e.name==='AbortError')return}
   await clip(toonAddress,'웹툰 링크를 복사했습니다. 카톡이나 밴드에 붙여 넣으세요.');
  };
 });

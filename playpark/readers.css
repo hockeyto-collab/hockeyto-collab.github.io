@@ -207,8 +207,14 @@
 .toolkit h2{margin:12px 0}
 .toolkit p{font-size:calc(1.065rem * var(--size))}
 .toolkit small{display:block;color:var(--grey);font-size:var(--small)}
-.linefiles{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:20px 0 9px}
-.linefiles a{background:#fff;font-weight:bold}
+.linefiles{margin:15px 0 10px;border-top:1px solid #bcc7bd}
+.linefile{display:grid;grid-template-columns:1fr minmax(0,1.4fr) 1fr;gap:6px;align-items:center;padding:8px 0;border-bottom:1px solid #c9cec6}
+.linefile b{font-size:calc(1.125rem * min(var(--size),1.13));color:var(--green2);font-variant-numeric:tabular-nums}
+.linefile .btn{padding:6px 5px;min-height:44px;font-weight:bold;background:white;gap:4px;white-space:nowrap}
+.linefile .btn svg{width:18px;height:18px;flex-shrink:0}
+.linefile .textlink{font-size:var(--label);color:var(--green);white-space:nowrap;justify-self:end;padding:0 4px}
+.linefile .btn:hover,.linefile .btn:focus-visible{background:var(--green);color:white}
+@media(max-width:365px){.linefile{grid-template-columns:1fr 1.5fr 1fr;gap:4px}.linefile .btn,.linefile .textlink{font-size:calc(.94rem * min(var(--size),1.08))}.linefile .textlink{padding:0}.linefile b{font-size:var(--label)}.linefile .btn svg{display:none}}
 .awardwrap details{border-bottom:1px solid #b8c6bb}
 .awardwrap summary{font-size:calc(1.15rem * var(--size));font-weight:bold;min-height:64px;gap:8px}
 .ment{padding:18px 0;border-top:1px solid #c3cec6;margin-top:15px;display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center}

@@ -38,6 +38,20 @@
 }
 
 /* Cover lines, correspondence, and field notes */
+.club-short{display:flex;align-items:center;justify-content:center;gap:clamp(14px,4vw,23px);margin:1.65em auto;padding:1.3rem .5rem;border-block:1px solid #d8ccb4;color:var(--green2);line-height:1.5;scroll-margin-top:1em}
+.club-short svg:first-child{width:2.4rem;height:3.85rem}
+.club-short strong{display:block;font:700 calc(1.34rem * var(--size))/1.4 var(--serif);letter-spacing:-.045em}
+.club-short .short-edition{display:flex;align-items:center;flex-wrap:wrap;gap:.25em .6em;margin-top:.28rem;color:var(--grey);font-size:calc(.975rem * min(var(--size),1.16))}
+.club-short i{width:3px;height:3px;border-radius:50%;background:var(--brass)}
+.club-short b{color:var(--brass)}
+.prose .club-short+h2{margin-top:1.2em}
+a.club-short b{color:var(--green);text-decoration:underline;text-underline-offset:.22em}
+a.club-short:hover{background:var(--cream)}
+@media (max-width:360px){
+ .club-short{padding-inline:0;gap:.7rem}
+ .club-short strong{font-size:calc(1.32rem * min(var(--size),1.15))}
+ .club-short svg:first-child{width:2rem;height:3.2rem}
+}
 .slide[data-slide="0"] .heropic{object-position:50% 51%}
 .slide[data-slide="0"] h1{letter-spacing:-.063em;margin:18px 0 15px;line-height:1.27}
 .slide[data-slide="0"] .slidewrap{padding-block:34px}

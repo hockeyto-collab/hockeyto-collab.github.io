@@ -1,6 +1,6 @@
-@font-face{font-family:ParkBook;src:url(media/serif.woff2?v=261215r9) format('woff2');font-weight:700;font-display:swap}
-@font-face{font-family:Park;src:url(media/sans.woff2?v=261215r9) format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:Park;src:url(media/strong.woff2?v=261215r9) format('woff2');font-weight:700 900;font-display:swap}
+@font-face{font-family:ParkBook;src:url(media/serif.woff2?v=261215r10) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Park;src:url(media/sans.woff2?v=261215r10) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Park;src:url(media/strong.woff2?v=261215r10) format('woff2');font-weight:700 900;font-display:swap}
 /* Scale the reading text independently from the tools and captions. */
 :root{
  --ink:#141c18;--green:#104b39;--green2:#0e3d30;--grey:#545e59;--line:#d5d9d6;

@@ -34,7 +34,7 @@ nav,.tools,.edition,.brand strong,.brand small,.eyeline,.cat,.readstory,.coverba
 .solid,.edge,.expandline button{border:1px solid var(--green);color:var(--green2)}
 .solid{color:white;background:var(--green);font-weight:700}
 .white{background:white;color:var(--green2)}
-.solid:hover,.tools .appopen:hover{background:#082d24}
+.solid:hover{background:#082d24}
 .edge:hover,.expandline button:hover,.pager button:hover{background:#ebf1ed}
 .cat,.eyeline{font-size:var(--small);letter-spacing:.015em;color:var(--green);gap:11px}
 .cat i,.edition i{height:12px;width:1px;background:#adb3ae}
@@ -60,14 +60,12 @@ nav,.tools,.edition,.brand strong,.brand small,.eyeline,.cat,.readstory,.coverba
 .tools .searchbtn svg{width:22px;height:22px}
 .tools .resize{font-size:1.23rem;gap:0;line-height:1;font-weight:700}
 .resize small{font-size:.85rem;margin-top:5px;font-weight:400}
-.tools .appopen{background:var(--green);color:white;font-size:.925rem;line-height:1;min-height:44px;padding:0 15px;gap:0;margin-left:12px;border-radius:2px}
-/* One source, two windows onto the app illustration. */
-.pp-face,.pp-green{position:relative;overflow:hidden;isolation:isolate;flex:none;aspect-ratio:1;background:#c7e6f5;pointer-events:none}
-.pp-face{width:31px;margin-right:8px;border-radius:50%;box-shadow:0 0 0 1px #edd48b}
-.pp-face img{position:absolute;width:226%;max-width:none;left:-63%;top:-245%}
-.tools .appopen{padding-left:9px}
-.tools .appopen:hover .pp-face,.tools .appopen:focus-visible .pp-face{box-shadow:0 0 0 2px #f3dc94}
+.tools .appopen{color:var(--green2);background:#fff;border:1px solid #77968b;border-radius:30px;min-height:44px;margin-left:12px;padding:0 17px 0 14px;gap:0;font-size:.95rem;font-weight:700;line-height:1.2;white-space:nowrap}
+.tools .appopen:is(:hover,:focus-visible){background:#f1f6f4;border-color:var(--green)}
+.tools .appopen:active{background:#e0ede7}
+.appopen svg{width:21px;height:21px;stroke-width:1.65;margin-right:7px}
 .appopen span{margin-inline-end:4px}
+.pp-green{position:relative;overflow:hidden;isolation:isolate;flex:none;aspect-ratio:1;background:#c7e6f5;pointer-events:none}
 nav{height:var(--nav-h);justify-content:center;gap:clamp(9px,1.05vw,17px);border-block:1px solid #e0e3df}
 nav a{
  display:flex;align-items:center;justify-content:center;gap:9px;
@@ -360,8 +358,7 @@ dialog{width:calc(100% - 32px);max-width:540px;max-height:86dvh;padding:24px 28p
  .tools .searchbtn svg{width:20px}
  .tools .resize{font-size:1.09rem}
  .tools .appopen{font-size:.9rem;padding:0 9px;min-height:44px}
- .tools .appopen{padding-left:6px}
- .pp-face{width:26px;margin-right:5px}
+ .appopen svg{width:19px;height:19px;margin-right:4px}
  nav{display:grid;grid-template-columns:repeat(5,minmax(44px,1fr)) minmax(62px,1.37fr);gap:clamp(3px,1.25vw,8px);padding-inline:2.25vw}
  nav a{flex-direction:column;font-size:clamp(.89rem,3.86vw,1rem);gap:3px;min-height:53px;min-width:0;padding:0;letter-spacing:-.035em;border-radius:7px}
  nav a svg{width:19px;height:19px;stroke-width:1.75}
@@ -483,7 +480,7 @@ dialog{width:calc(100% - 32px);max-width:540px;max-height:86dvh;padding:24px 28p
  .brand strong{font-size:.75rem;letter-spacing:-.04em;gap:4px}
  .brand small{font-size:.745rem;padding-left:4px}
  .brand small svg{width:12px}
- .tools .appopen{padding:0 5px;margin-left:0}.pp-face{width:25px;margin-right:5px}
+ .tools .appopen{padding:0 5px;margin-left:0}
  .actions>*,.actions>*:last-child{gap:4px;font-size:.86rem}
  .actions svg{width:15px}
  .tcopy .choices{gap:7px}
@@ -496,7 +493,7 @@ dialog{width:calc(100% - 32px);max-width:540px;max-height:86dvh;padding:24px 28p
 @media(max-width:342px){
  nav{gap:2px;padding-inline:4px}
 
- .pp-face{width:22px;margin-right:4px}
+ .appopen svg{width:18px;height:18px;margin-right:3px}
  .tools .appopen{padding-inline:4px}
  .brand strong{letter-spacing:-.045em;font-size:.73rem}
  .brand small{padding-left:3px;font-size:.72rem}

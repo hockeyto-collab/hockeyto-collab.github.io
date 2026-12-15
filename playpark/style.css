@@ -1,6 +1,6 @@
-@font-face{font-family:ParkBook;src:url(media/serif.woff2?v=261215r5) format('woff2');font-weight:700;font-display:swap}
-@font-face{font-family:Park;src:url(media/sans.woff2?v=261215r5) format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:Park;src:url(media/strong.woff2?v=261215r5) format('woff2');font-weight:700 900;font-display:swap}
+@font-face{font-family:ParkBook;src:url(media/serif.woff2?v=261215r6) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Park;src:url(media/sans.woff2?v=261215r6) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Park;src:url(media/strong.woff2?v=261215r6) format('woff2');font-weight:700 900;font-display:swap}
 /* Scale the reading text independently from the tools and captions. */
 :root{
  --ink:#141c18;--green:#104b39;--green2:#0e3d30;--grey:#545e59;--line:#d5d9d6;
@@ -199,6 +199,14 @@ body[data-story=toon] .author .share{display:none}
 .footnav b{font-weight:400;font-size:.875rem;color:#4b574f}
 .footnav>*:hover{text-decoration:underline;text-underline-offset:4px}
 footer p{font-size:var(--small);margin-top:4px;color:var(--grey)}
+
+#foot .imprint,#foot .desk{display:flex;align-items:center;flex-wrap:wrap;column-gap:1.4rem;row-gap:0;font-size:calc(.8125rem * min(1.18,var(--size)))}
+#foot .desk{margin-top:0}
+#foot .desk a{display:inline-flex;align-items:center;min-height:44px}
+#foot .rights-contact{color:#305645}
+#rights .subnote{margin-top:16px;line-height:1.65}
+#rights .btn{margin-top:10px}
+@media(max-width:580px){#foot .imprint,#foot .desk{flex-direction:column;align-items:flex-start}#foot .imprint{row-gap:3px}}
 
 /* Reading pages */
 .long{padding:50px 0 12px}

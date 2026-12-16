@@ -91,7 +91,7 @@ if(slides.length){
 const issueURL=document.body.dataset.home;
 A('.copyhome').forEach(b=>b.onclick=()=>{b.closest('dialog')?.close();clip(issueURL,'매거진 링크를 복사했습니다. 카톡이나 밴드에 붙여 넣으세요.')});
 A('[data-share]').forEach(b=>b.onclick=async()=>{
- const url=b.dataset.share?issueURL:Q('link[rel=canonical]').href;
+ const url=b.dataset.share?issueURL:Q('meta[property="og:url"]').content;
  const title=b.dataset.share?'플레이파크 매거진 12월 창간호 · 둘 다 61타, 왜 한 사람만 우승했을까?':document.title;
  const message=b.dataset.share?'우리 모임이라면 같은 61타, 누가 우승일까요? 평창의 승부와 1m 퍼팅 연습, 월례회 조 편성표까지 함께 보세요.':document.body.dataset.story==='seosan'?'이 뒷모습, 알아보시겠어요? 해 질 녘 서산 더파인이 표지에 실렸습니다. 서산판 18쪽을 무료로 읽어 보세요.':document.body.dataset.story==='club'?'우리 동호회는 동타가 나오면 어떻게 하나요? 평창과 대구 수성의 월례대회 이야기입니다.':'';
  if(navigator.share)try{await navigator.share({title,url,...(message?{text:message}:{})});return}catch(er){if(er.name==='AbortError')return}

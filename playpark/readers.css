@@ -257,6 +257,56 @@ a.club-short:hover{background:var(--cream)}
  .slide[data-slide="2"] .coverphoto::after{background:linear-gradient(#082218f5 0%,#0e221ba8 28%,#0e221b18 49%,#0b281cde 83%,#041e14f9 100%)}
 }
 
+/* Issue covers link to the reading copy. The neighboring action saves a copy. */
+.issue-strip:not([hidden]){display:flex;gap:24px;justify-content:space-between;align-items:center;padding-block:10px;flex-wrap:wrap}
+.issue-strip[hidden]{display:none}
+.issue-strip>*{color:var(--green2);white-space:nowrap}
+.issue-strip .read-issue{display:flex;align-items:center;gap:12px;line-height:1.45}
+.read-issue img{display:block;width:31px;box-shadow:1px 2px 5px #0a211e38}
+.read-issue small{display:block;font-size:.825rem;color:var(--grey)}
+.read-issue strong{display:flex;gap:4px;align-items:center;font-size:1.1rem}
+.read-issue svg{width:16px;height:16px}
+.read-issue:hover strong{text-decoration:underline;text-underline-offset:4px}
+.issue-strip .share,.issue-strip .btn{display:inline-flex;align-items:center;gap:6px;min-height:46px;padding:8px 13px;font-size:1rem;font-weight:700;border-radius:4px}
+.issue-strip .share{background:var(--green2);color:white}
+.issue-strip .share svg{color:inherit}
+.issue-strip .share:hover{background:#09281e}
+.issue-strip .btn svg,.issue-strip .share svg{width:18px;height:18px}
+.local-tools,body[data-story="seosan"] .arintro,body[data-story="seosan"] .articlecover{width:calc(100% - 2 * var(--gutter));max-width:728px;margin-inline:auto}
+.local-tools .issue-strip{padding-block:14px 8px}
+.local-tools .btn{margin-left:auto}
+.local-tools .author{margin-top:6px;padding:0;gap:4px}
+body[data-story="seosan"] .long{padding-top:28px}
+body[data-story="seosan"] .articlecover{margin-top:18px}
+body[data-story="seosan"] .articlecover img{aspect-ratio:1.49;object-position:50% 53%}
+body[data-story="seosan"] .prose{margin-top:18px}
+.cover-call p{font-size:.91em;margin:8px 0 15px}
+.record-origin,.howto-link{display:flex;min-height:44px;align-items:center;gap:7px;text-decoration:underline;text-underline-offset:4px;color:var(--green)}
+.record-origin{justify-content:flex-end;font-size:var(--credit)}
+.howto-link{margin-top:7px;font-size:var(--label)}
+.howto-link svg{flex:none}
+@media(max-width:760px){
+ .hero .issue-strip{margin-inline:var(--gutter)}
+ .issue-strip:not([hidden]){gap:6px;padding-block:9px}
+ .issue-strip .read-issue{gap:9px}
+ .issue-strip .btn,.issue-strip .share{font-size:clamp(.94rem,4vw,1rem);padding-inline:9px;gap:4px}
+ .issue-strip .btn{margin-left:auto}
+ .read-issue strong{font-size:1.04rem;gap:1px}
+ .read-issue small{font-size:.785rem}
+ body[data-story="seosan"] .long{padding-top:20px}
+ body[data-story="seosan"] .articlecover img{aspect-ratio:1.27}
+ body[data-story="seosan"] .arintro .dek{display:none}
+ body[data-story="seosan"] .arintro h1{margin:8px 0}
+ body[data-story="seosan"] .articlecover{margin-top:12px}
+ .local-tools .author{font-size:.815rem}
+}
+@media(max-width:365px){
+ .issue-strip .btn svg{display:none}
+ .issue-strip .btn,.issue-strip .share{padding-inline:7px}
+ .read-issue img{width:26px}
+ .issue-strip .read-issue{gap:6px}
+}
+
 /* Reader correspondence */
 #letters .inboxlinks{display:grid;grid-template-columns:1fr;gap:9px;min-width:216px}
 #letters .inboxlinks .btn{border:1px solid #dee9df;font-weight:700;width:100%;min-height:50px;line-height:1.4;border-radius:4px}

@@ -42,7 +42,7 @@ Q('#manual').onclick=()=>{let b=Q('#copyarea');b.select();b.setSelectionRange(0,
 A('[data-records]').forEach(b=>b.onclick=()=>clip(b.dataset.records,'두 대회의 기록과 출처를 복사했습니다.'));
 A('[data-notice]').forEach(b=>b.onclick=()=>{
  let i=b.dataset.notice,e=eventsData[i];
- clip([e[3],e[4],e[1]+' · '+e[2],e[5],'자료　'+e[6][0][0]+' '+e[6][0][1],'출처　플레이파크 매거진 2026. 12. 15.',new URL('#event-'+i,issueURL).href].join('\n'),'대회 안내를 복사했습니다. 단체방에 붙여 넣으세요.')
+ clip([e[3],e[4],e[1]+' · '+e[2],e[5],'자료　'+e[6][0][0]+' '+e[6][0][1],'출처　플레이파크 매거진 2026. 12. 16.',new URL('#event-'+i,issueURL).href].join('\n'),'대회 안내를 복사했습니다. 단체방에 붙여 넣으세요.')
 });
 const slides=A('[data-slide]');
 if(slides.length){
@@ -50,6 +50,8 @@ if(slides.length){
  function show(i){
   ix=(i+slides.length)%slides.length;
   slides.forEach((el,n)=>el.hidden=n!==ix);
+  const edition=slides[ix].getAttribute('href')==='seosan.html'?'seosan':'national';
+  A('.coverbar [data-edition]').forEach(el=>el.hidden=el.dataset.edition!==edition);
   $id('slideindex').textContent=String(ix+1).padStart(2,'0');
  }
  A('[data-shift]').forEach(b=>b.onclick=()=>show(ix+Number(b.dataset.shift)));
@@ -91,7 +93,7 @@ A('.copyhome').forEach(b=>b.onclick=()=>{b.closest('dialog')?.close();clip(issue
 A('[data-share]').forEach(b=>b.onclick=async()=>{
  const url=b.dataset.share?issueURL:Q('link[rel=canonical]').href;
  const title=b.dataset.share?'플레이파크 매거진 12월 창간호 · 둘 다 61타, 왜 한 사람만 우승했을까?':document.title;
- const message=b.dataset.share?'영하 8도에 모인 145명. 평창파크골프클럽의 61타 승부와 국밥 이야기.':document.body.dataset.story==='seosan'?'이 뒷모습, 누군지 아시겠어요? 우리 구장이 표지에 실렸습니다.':document.body.dataset.story==='club'?'우리 동호회는 동타가 나오면 어떻게 하나요? 평창과 대구 수성의 월례대회 이야기입니다.':'';
+ const message=b.dataset.share?'우리 모임이라면 같은 61타, 누가 우승일까요? 평창의 승부와 1m 퍼팅 연습, 월례회 조 편성표까지 함께 보세요.':document.body.dataset.story==='seosan'?'이 뒷모습, 알아보시겠어요? 해 질 녘 서산 더파인이 표지에 실렸습니다. 서산판 18쪽을 무료로 읽어 보세요.':document.body.dataset.story==='club'?'우리 동호회는 동타가 나오면 어떻게 하나요? 평창과 대구 수성의 월례대회 이야기입니다.':'';
  if(navigator.share)try{await navigator.share({title,url,...(message?{text:message}:{})});return}catch(er){if(er.name==='AbortError')return}
  await clip(url,'링크를 복사했습니다. 카톡이나 밴드에 붙여 넣으세요.');
 });
@@ -103,7 +105,7 @@ function getFile(path){
  const payload=await r.arrayBuffer();
  const sig=Array.from(new Uint8Array(payload,0,4)).join('.');
  if(sig!==(pdf?'37.80.68.70':'137.80.78.71'))throw new Error('format');
- const file=new File([payload],path.includes('toon-01.pdf')?'PlayPark-Toon-01.pdf':pdf?'PlayPark-2026-12.pdf':'PlayPark-Toon-01.png',{type:pdf?'application/pdf':'image/png'});
+ const file=new File([payload],path.includes('toon-01.pdf')?'PlayPark-Toon-01.pdf':path.toLowerCase().includes('seosan')?'PlayPark-Seosan-2026-12.pdf':pdf?'PlayPark-2026-12.pdf':'PlayPark-Toon-01.png',{type:pdf?'application/pdf':'image/png'});
  return file;
  }).catch(()=>{cached.delete(path);return null}));
  return cached.get(path);

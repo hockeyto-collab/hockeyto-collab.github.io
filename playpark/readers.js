@@ -28,14 +28,14 @@
       if (list.children[i] !== row) list.insertBefore(row, list.children[i]);
     });
     if (tee) {
-      tee.hidden = kst >= '2026-12-25T23:55';
+      tee.hidden = kst >= '2026-12-25T16:00';
       tee.querySelector('span').textContent = kst < '2026-12-16T09:00'
         ? '12월 16일 오전 9시부터 잔여석 신청'
         : '남은 자리 확인하기';
     }
     clearTimeout(nextRefresh);
     const upcoming = matches.flatMap(m => m.phases.map(p => p[0] + 'T00:00'));
-    upcoming.push('2026-12-16T09:00', '2026-12-25T23:55');
+    upcoming.push('2026-12-16T09:00', '2026-12-25T16:00');
     const next = upcoming.filter(d => d > kst).sort()[0];
     if (next) nextRefresh = setTimeout(refresh,
       Math.max(1000, Math.min(2147483000, Date.parse(next + ':00+09:00') - now + 100)));
@@ -50,12 +50,11 @@
   for (const note of document.querySelectorAll('[data-groupnote]')) {
     note.onclick=()=>clip(note.dataset.groupnote,'문구와 링크를 복사했습니다. 단체방에 붙여 넣으세요.');
   }
-  const pine=document.querySelector('[data-pine]');
-  if(pine) pine.onclick=async()=>{
+  for(const pine of document.querySelectorAll('[data-pine]')) pine.onclick=async()=>{
     const url=new URL('seosan.html',issueURL).href;
     const title='플레이파크 매거진 · 서산 더파인 특별판';
     if(navigator.share)try{
-      await navigator.share({title,text:'이 뒷모습, 누군지 아시겠어요? 우리 구장이 창간호 표지에 실렸습니다.',url});return;
+      await navigator.share({title,text:'이 뒷모습, 알아보시겠어요? 해 질 녘 서산 더파인이 표지에 실렸습니다. 서산판 18쪽을 무료로 읽어 보세요.',url});return;
     }catch(e){if(e.name==='AbortError')return}
     await clip(url,'서산판 링크를 복사했습니다.');
   };
@@ -63,7 +62,7 @@
   if(reserve){
     const update=()=>{
       const now=Date.now();
-      reserve.textContent=now>=Date.parse("2026-12-25T23:55+09:00")?'이 예약은 마감됐습니다.':now>=Date.parse("2026-12-16T09:00+09:00")?'예약 기간 · 잔여석은 서울시에서 확인하세요.':'2026년 12월 16일 오전 9시부터 잔여석 신청';
+      reserve.textContent=now>=Date.parse("2026-12-25T16:00+09:00")?'이 예약은 마감됐습니다.':now>=Date.parse("2026-12-16T09:00+09:00")?'예약 기간 · 잔여석은 서울시에서 확인하세요.':'2026년 12월 16일 오전 9시부터 잔여석 신청';
     };update();window.addEventListener('pageshow',update);
   }
   const box=document.getElementById('voice');

@@ -367,3 +367,35 @@ body[data-story="seosan"] .prose{margin-top:18px}
 }
 @media(max-width:355px){#letters .inboxlinks{grid-template-columns:1fr}#write-title{font-size:1.3rem}}
 @media(max-width:415px){html[data-scale="1.29"] #letters .inboxlinks{grid-template-columns:1fr}}
+
+.trendline{display:flex;align-items:center;gap:4%;border-block:1px solid #b9a277;padding:18px clamp(16px,3%,36px);color:var(--green2);background:#f8f6f0}
+.trendline>span{color:#785624;font-weight:700;font-size:var(--label);line-height:1.55}
+.trendline small{display:block;font-size:var(--small);font-weight:400;color:var(--grey)}
+.trendline strong{font:700 calc(1.4rem * var(--size))/1.45 var(--serif);letter-spacing:-.045em}
+.trendline b{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:var(--label);white-space:nowrap}
+.trendline:hover strong,.trendline:focus-visible strong{text-decoration:underline;text-underline-offset:5px}
+.prose .trendline{margin-top:35px}
+.feature-trend .arintro{max-width:728px}
+.feature-trend .author{gap:4px 18px}
+.feature-trend .prose{margin-top:18px}
+.course-count{padding:21px 4% 12px;border-top:2px solid var(--green);background:var(--paper)}
+.course-count strong{font-size:.94em;display:block}
+.course-count small{font-weight:400;white-space:nowrap;font-size:var(--small);color:var(--grey)}
+.course-bars{display:grid;grid-template-columns:repeat(5,1fr);padding:18px 0 7px;text-align:center;color:var(--green);align-items:end;font-variant-numeric:tabular-nums}
+.course-bars b{font-size:calc(1.1rem * min(var(--size),1.18))}
+.course-bars span{display:block;font-size:var(--small);padding-top:5px;color:var(--ink);border-top:1px solid #a8b9ad}
+.course-bars i{display:block;width:46%;margin:4px auto 0;background:#84a396}
+.course-bars div:last-child i{background:var(--green)}
+.first-visit{padding:1.15em 6%;background:var(--cream);border-top:1px solid #cbb383;margin-top:1.7em}
+.first-visit>b{color:var(--green)}
+.first-visit>p{margin-top:10px;font-size:.94em}
+.first-visit button{white-space:normal;height:auto;min-height:50px;max-width:100%;padding:10px 15px}
+@media(max-width:740px){
+ .trendline{display:grid;grid-template-columns:1fr auto;gap:10px 8px;padding:16px 4%}
+ .trendline>span{grid-column:1/-1;display:flex;align-items:center;gap:0 12px;flex-wrap:wrap;font-size:var(--small)}
+ .trendline strong{font-size:calc(1.18rem * var(--size));text-wrap:balance}
+ .trendline b{font-size:var(--small);gap:2px}
+ .trendline svg{width:18px}
+ .feature-trend .author{display:block}
+ .feature-trend .author .row{margin-top:8px}
+}

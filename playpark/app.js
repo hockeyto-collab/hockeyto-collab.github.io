@@ -105,7 +105,7 @@ function getFile(path){
  const payload=await r.arrayBuffer();
  const sig=Array.from(new Uint8Array(payload,0,4)).join('.');
  if(sig!==(pdf?'37.80.68.70':'137.80.78.71'))throw new Error('format');
- const file=new File([payload],path.includes('digest.pdf')?'PlayPark-Digest-2026-12.pdf':path.includes('toon-01.pdf')?'PlayPark-Toon-01.pdf':path.toLowerCase().includes('seosan')?'PlayPark-Seosan-2026-12.pdf':pdf?'PlayPark-2026-12.pdf':'PlayPark-Toon-01.png',{type:pdf?'application/pdf':'image/png'});
+ const file=new File([payload],(path.includes('digest.pdf')||path.includes('PlayPark_Vol01_20261218.pdf'))?'PlayPark_Vol01_20261218.pdf':path.includes('toon-01.pdf')?'PlayPark-Toon-01.pdf':path.toLowerCase().includes('seosan')?'PlayPark-Seosan-2026-12.pdf':pdf?'PlayPark-2026-12.pdf':'PlayPark-Toon-01.png',{type:pdf?'application/pdf':'image/png'});
  return file;
  }).catch(()=>{cached.delete(path);return null}));
  return cached.get(path);

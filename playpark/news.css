@@ -1,0 +1,65 @@
+.pp-daily-band {background:#104b39;color:#fff}
+#pp-daily {display:flex;align-items:center;gap:1.35rem;padding-block:1rem;line-height:1.45;font-size:1rem}
+#pp-daily span {font-weight:700;white-space:nowrap}
+#pp-daily b {font-family:Georgia,serif;color:#ffe0a5;margin-left:.2em}
+#pp-daily time {font-size:.95rem;color:#e0ede7}
+#pp-daily strong {font-size:1.15rem;font-weight:700;padding-left:1.4rem;border-left:1px solid #88a99d;flex:1}
+#pp-daily em {font-style:normal;white-space:nowrap;font-size:.95rem;text-decoration:underline;text-underline-offset:4px}
+#pp-daily:hover strong {text-decoration:underline;text-underline-offset:5px}
+#pp-daily:focus-visible {outline:3px solid #ffdc92;outline-offset:-3px}
+@media(max-width:850px) {
+  #pp-daily {display:grid;grid-template-columns:auto 1fr auto;gap:.28rem .9rem;padding-block:.8rem}
+  #pp-daily strong {grid-area:2/1/3/-1;font-size:1.1rem;border:0;padding:0}
+  #pp-daily em {grid-column:3;grid-row:1}
+}
+@media(max-width:370px) {
+  #pp-daily {gap:.25rem .55rem}
+  #pp-daily em,#pp-daily time {font-size:.875rem}
+}
+html:has(.daily) {scroll-padding-top:1rem}
+.daily {--ink:#141f19;--green:#104b39;color:var(--ink);font-size:calc(1.15rem * var(--size));line-height:1.8}
+.news-wrap {width:min(89%,760px);margin:0 auto}
+.news-head {border-bottom:1px solid var(--line)}
+.news-head .news-wrap,.news-tools,.news-logo,.news-date,.daily .source,.news-foot {display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.news-head .news-wrap {min-height:5.5rem}
+.news-logo img {width:8.7rem;height:auto}
+.news-logo span {font:700 1.65rem/1 var(--serif);letter-spacing:-.08em}
+.news-tools button,.more-news {font-size:1rem;font-weight:700;line-height:1.5;min-height:44px;padding:.5rem .95rem;border-radius:7px;color:var(--green);border:1px solid #9cb4ab}
+.news-tools #share {background:var(--green);color:white;border-color:var(--green)}
+#copy-status:not(:empty) {padding:.7rem;background:#eff7f2;color:var(--green);text-align:center;font-size:1rem}
+.news-deck {padding:2.3rem 0 1.9rem;border-bottom:3px solid var(--green)}
+.news-date {font-size:1rem;color:var(--green);font-weight:700}
+.news-date a,.daily .source a,.recent,.news-foot a {text-decoration:underline;text-underline-offset:.28em;font-weight:700;padding:.55rem 0}
+.daily h1 {font-size:calc(clamp(1.7rem,6.9vw,2.95rem) * min(1.14,var(--size)));color:var(--green);margin:.35em 0 .42em;line-height:1.32}
+.news-deck p {font-size:1.08em;line-height:1.65;color:#34483e}
+.daily article {border-bottom:1px solid #b9c8c1;padding:2.05rem 0 1.4rem}
+.daily .location {display:flex;align-items:center;flex-wrap:wrap;gap:.35rem .85rem;font-size:calc(1rem * min(1.14,var(--size)));line-height:1.4;color:#5a605e}
+.daily .location b {font:700 1.85rem/1.1 Georgia,serif;color:var(--green)}
+.daily .location span:first-of-type {color:var(--green);font-weight:700}
+.daily .location span+span {border-left:1px solid #b0b7b1;padding-left:.85rem}
+.daily h2 {font-size:calc(clamp(1.43rem,4vw,1.85rem) * var(--size));line-height:1.45;margin:.52em 0}
+.daily .tip {margin-top:.85em;padding:.78em 1em;background:#f0f5f0;font-size:.94em}
+.daily .tip strong {color:var(--green);margin-right:.35em}
+.daily .source {font-size:calc(.975rem * min(1.14,var(--size)));color:#535e57;margin-top:.5rem;line-height:1.48}
+.daily .source a,.recent,.news-foot a {color:var(--green);white-space:nowrap}
+#editions {padding:2rem 0;border-top:2px solid var(--green);font-size:1.05rem}
+#editions h2 {display:inline-block;margin:0 1rem .7em 0}
+#history a {display:grid;grid-template-columns:7rem 1fr;gap:.8rem;align-items:baseline;border-top:1px solid var(--line);padding:1rem 0}
+#history time {color:#505c53;font-variant-numeric:tabular-nums;font-size:.975rem}
+#history a[aria-current],#history a:hover {color:var(--green);font-weight:700}
+.more-news {width:100%}
+.news-foot {font-size:1rem;padding:1rem 0 2.4rem;border-top:1px solid var(--line)}
+@media(max-width:550px){
+  .news-head .news-wrap {min-height:4.7rem;width:92%}
+  .news-tools,.news-logo {gap:.35rem}
+  .news-logo img {width:clamp(5.35rem,26vw,7.4rem)}
+  .news-logo span {font-size:1.25rem}
+  .news-tools button {font-size:.95rem;padding:.48rem .67rem}
+  .news-deck {padding:1.1rem 0 1.4rem}
+  .daily article {padding:1.55rem 0 1.1rem}
+  .daily .location {font-size:.95rem;gap:.3rem .6rem}
+  .daily .location span+span {padding-left:.6rem}
+  .daily .tip {padding:.7em .8em}
+  #history a {display:flex;flex-direction:column;gap:.2rem}
+}
+@media(max-width:345px) {.news-tools button {padding:.4rem .5rem}.news-logo span{font-size:1.05rem}}

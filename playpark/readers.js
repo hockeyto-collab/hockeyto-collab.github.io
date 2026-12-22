@@ -51,12 +51,12 @@
     note.onclick=()=>clip(note.dataset.groupnote,'문구와 링크를 복사했습니다. 단체방에 붙여 넣으세요.');
   }
   for(const pine of document.querySelectorAll('[data-pine]')) pine.onclick=async()=>{
-    const url=new URL('pine.html',issueURL).href;
-    const title='플레이파크 매거진 · 서산 더파인 특별판';
+    const url=new URL('pine.html?v=20261222-full',issueURL).href;
+    const title='플레이파크 매거진 · 서산 더파인 이야기';
     if(navigator.share)try{
-      await navigator.share({title,text:'이 뒷모습, 알아보시겠어요? 해 질 녘 서산 더파인이 표지에 실렸습니다. 서산판 18쪽을 무료로 읽어 보세요.',url});return;
+      await navigator.share({title,text:'서산 더파인월요클럽의 첫 리그와 동호회 이야기를 만나보세요.',url});return;
     }catch(e){if(e.name==='AbortError')return}
-    await clip(url,'서산판 링크를 복사했습니다.');
+    await clip(url,'서산 공개 기사 링크를 복사했습니다.');
   };
   const reserve=document.querySelector('[data-reserve]');
   if(reserve){

@@ -22,7 +22,7 @@ function setMode(m){mode=m;A('[data-mode]').forEach(b=>b.setAttribute('aria-pres
 function matches(){
  const f=Q('#found'),str=Q('#query').value.trim().toLowerCase().replace(/\s/g,'');f.replaceChildren();
  indexData.filter(e=>(mode==='all'||favs.includes(e[0]))&&(e[1]+e[2]+e[4]).replace(/\s/g,'').toLowerCase().includes(str)).forEach(e=>{
-  const a=document.createElement('a'),img=document.createElement('img'),b=document.createElement('span'),sm=document.createElement('small');img.src='media/'+e[3]+'.webp';img.alt='';a.href=e[0];sm.textContent=e[2];b.append(sm,document.createTextNode(e[1]));a.append(img,b);f.append(a);
+  const a=document.createElement('a'),img=document.createElement('img'),b=document.createElement('span'),sm=document.createElement('small');img.src='media/'+e[3]+'.webp';img.alt='';a.href=e[0];if(e[0].endsWith('.pdf')||e[0].includes('/desk?issue=')){a.target='_blank';a.rel='noopener noreferrer'}sm.textContent=e[2];b.append(sm,document.createTextNode(e[1]));a.append(img,b);f.append(a);
  });
  if(!f.childElementCount)f.textContent=(mode==='saved'&&!str)?'기사 제목 아래 ‘기사 보관’을 누르면 이곳에서 다시 읽을 수 있습니다.':'검색 결과가 없습니다. 다른 말로 찾아보세요.'
 }
@@ -50,7 +50,7 @@ if(slides.length){
  function show(i){
   ix=(i+slides.length)%slides.length;
   slides.forEach((el,n)=>el.hidden=n!==ix);
-  const edition=slides[ix].getAttribute('href')==='seosan.html'?'seosan':'national';
+  const edition=slides[ix].getAttribute('href').split('?')[0]==='seosan.html'?'seosan':'national';
   A('.coverbar [data-edition]').forEach(el=>el.hidden=el.dataset.edition!==edition);
   $id('slideindex').textContent=String(ix+1).padStart(2,'0');
  }
@@ -89,12 +89,12 @@ if(slides.length){
  window.addEventListener('hashchange',reveal);window.addEventListener('load',reveal);reveal();
 }
 const issueURL=document.body.dataset.home;
-const isNationalIssue=(path='')=>path.endsWith('digest.pdf')||path.endsWith('PlayPark_Vol01_20261219_Monthly.pdf');
+const isNationalIssue=(path='')=>path.endsWith('PlayPark_Vol01_20261218.pdf');
 A('.copyhome').forEach(b=>b.onclick=()=>{b.closest('dialog')?.close();clip(issueURL,'매거진 링크를 복사했습니다. 카톡이나 밴드에 붙여 넣으세요.')});
 A('[data-share]').forEach(b=>b.onclick=async()=>{
  const url=isNationalIssue(b.dataset.share)?b.dataset.share:b.dataset.share?issueURL:Q('meta[property="og:url"]').content;
- const title=isNationalIssue(b.dataset.share)?'플레이파크 12월호 · 서산의 월요일, 평창의 61타':b.dataset.share?'플레이파크 매거진 12월 창간호 · 둘 다 61타, 왜 한 사람만 우승했을까?':document.title;
- const message=isNationalIssue(b.dataset.share)?'18명 중 한 명이 당일 아침에 빠지면 조를 어떻게 바꿀까요? 1m 퍼팅 연습과 대회·원정 달력까지, 플레이파크 12월호 32쪽을 무료로 읽어 보세요.':b.dataset.share?'우리 모임이라면 같은 61타, 누가 우승일까요? 평창의 승부와 1m 퍼팅 연습, 월례회 조 편성표까지 함께 보세요.':document.body.dataset.story==='seosan'?'이 뒷모습, 알아보시겠어요? 해 질 녘 서산 더파인이 표지에 실렸습니다. 서산판 18쪽을 무료로 읽어 보세요.':document.body.dataset.story==='club'?'우리 동호회는 동타가 나오면 어떻게 하나요? 평창과 대구 수성의 월례대회 이야기입니다.':'';
+ const title=isNationalIssue(b.dataset.share)?'플레이파크 12월호 · 서산의 월요일, 평창의 한 끼':b.dataset.share?'플레이파크 매거진 12월 창간호 · 둘 다 61타, 왜 한 사람만 우승했을까?':document.title;
+ const message=isNationalIssue(b.dataset.share)?'서산의 월요일, 평창의 한 끼. 동호회 이야기와 실전 노트, 전국 구장 소식까지 플레이파크 창간호 64쪽을 무료로 읽어 보세요.':b.dataset.share?'우리 모임이라면 같은 61타, 누가 우승일까요? 평창의 승부와 1m 퍼팅 연습, 월례회 조 편성표까지 함께 보세요.':document.body.dataset.story==='seosan'?'서산 더파인월요클럽의 첫 리그와 동호회 이야기를 만나보세요.':document.body.dataset.story==='club'?'우리 동호회는 동타가 나오면 어떻게 하나요? 평창과 대구 수성의 월례대회 이야기입니다.':'';
  if(navigator.share)try{await navigator.share({title,url,...(message?{text:message}:{})});return}catch(er){if(er.name==='AbortError')return}
  await clip(url,'링크를 복사했습니다. 카톡이나 밴드에 붙여 넣으세요.');
 });
@@ -106,7 +106,7 @@ function getFile(path){
  const payload=await r.arrayBuffer();
  const sig=Array.from(new Uint8Array(payload,0,4)).join('.');
  if(sig!==(pdf?'37.80.68.70':'137.80.78.71'))throw new Error('format');
- const file=new File([payload],isNationalIssue(path)?'PlayPark_Vol01_20261219_Monthly.pdf':path.endsWith('PlayPark_Vol01_20261219.pdf')?'PlayPark_Vol01_20261219.pdf':path.endsWith('PlayPark_Vol01_20261218.pdf')?'PlayPark_Vol01_20261218.pdf':path.includes('toon-01.pdf')?'PlayPark-Toon-01.pdf':path.toLowerCase().includes('seosan')?'PlayPark-Seosan-2026-12.pdf':pdf?'PlayPark-2026-12.pdf':'PlayPark-Toon-01.png',{type:pdf?'application/pdf':'image/png'});
+ const file=new File([payload],isNationalIssue(path)?'PlayPark_Vol01_20261218.pdf':path.endsWith('PlayPark_Vol01_20261219.pdf')?'PlayPark_Vol01_20261219.pdf':path.includes('toon-01.pdf')?'PlayPark-Toon-01.pdf':path.toLowerCase().includes('seosan')?'PlayPark-Seosan-2026-12.pdf':pdf?'PlayPark-2026-12.pdf':'PlayPark-Toon-01.png',{type:pdf?'application/pdf':'image/png'});
  return file;
  }).catch(()=>{cached.delete(path);return null}));
  return cached.get(path);

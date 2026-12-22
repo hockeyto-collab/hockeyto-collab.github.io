@@ -399,3 +399,16 @@ body[data-story="seosan"] .prose{margin-top:18px}
  .feature-trend .author{display:block}
  .feature-trend .author .row{margin-top:8px}
 }
+
+/* December full editions. Keep the members-only PDF separate from public article sharing. */
+.pinebar.full-issue{display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap;padding:16px 0 11px;border-bottom:0}
+.pinebar.full-issue .btn{font-size:1.05rem;padding-inline:18px}
+.pinebar.full-issue .share{margin-left:auto}
+.full-note{margin:0 0 20px;padding:0 0 16px;border-bottom:1px solid var(--line);color:#435b50;font-size:.97rem;line-height:1.65;word-break:keep-all}
+.issue-strip[data-edition="seosan"] .read-issue small{color:#235541;font-weight:650}
+.issue-strip[data-edition="seosan"] .read-issue img{width:34px;height:54px;object-fit:cover}
+.issue-strip[data-edition="seosan"] .read-issue strong{font-size:1.08rem}
+.booktext .pp-full-member{display:inline-flex;align-items:center;gap:7px;color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:620px){.pinebar.full-issue{gap:8px}.pinebar.full-issue .btn{font-size:1rem;padding-inline:13px}.pinebar.full-issue .share{font-size:.96rem}.pinepost h2{font-size:clamp(1.1rem,4.5vw,1.35rem)}.full-note{font-size:.94rem}.issue-strip[data-edition="seosan"]:not([hidden]){display:flex;gap:6px}.issue-strip[data-edition="seosan"] .read-issue{gap:5px}.issue-strip[data-edition="seosan"] .read-issue small{font-size:.83rem}.issue-strip[data-edition="seosan"] .read-issue strong{font-size:1rem}.issue-strip[data-edition="seosan"] .btn{font-size:.95rem;padding-inline:9px}}
+@media(max-width:480px){.issue-strip[data-edition="seosan"] .read-issue img,.issue-strip[data-edition="seosan"] .btn svg,.issue-strip[data-edition="seosan"] .share svg{display:none}.issue-strip[data-edition="seosan"] .share,.issue-strip[data-edition="seosan"] .btn{font-size:.9rem;padding-inline:8px}}
+@media(max-width:360px){.pinebar.full-issue .share{margin-left:0}.issue-strip[data-edition="seosan"] .read-issue{flex:1 1 100%}.issue-strip[data-edition="seosan"] .btn{margin-left:0}}

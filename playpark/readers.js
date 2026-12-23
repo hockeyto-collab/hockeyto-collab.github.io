@@ -52,11 +52,11 @@
   }
   for(const pine of document.querySelectorAll('[data-pine]')) pine.onclick=async()=>{
     const url=new URL('winter.html',issueURL).href;
-    const title='플레이파크 매거진 · 서산 더파인 이야기';
+    const title='플레이파크 매거진 · 더 파인 월요 파크골퍼 클럽 이야기';
     if(navigator.share)try{
-      await navigator.share({title,text:'아홉 팀의 동시 출발과 내리막 59m. 서산 더파인월요클럽의 12월 월례회 후기를 만나보세요.',url});return;
+      await navigator.share({title,text:'아홉 팀의 동시 출발과 내리막 59m. 더 파인 월요 파크골퍼 클럽의 12월 월례회 후기를 만나보세요.',url});return;
     }catch(e){if(e.name==='AbortError')return}
-    await clip(url,'서산 공개 기사 링크를 복사했습니다.');
+    await clip(url,'동호회 공개 기사 링크를 복사했습니다.');
   };
   const reserve=document.querySelector('[data-reserve]');
   if(reserve){
@@ -337,7 +337,7 @@ document.querySelectorAll('[data-line]').forEach(button=>{
   function deepLink(){
     const match=/^#write-(person|club|photo|info|letter|rights|dinner)(?:-(pdf|pine))?$/.exec(location.hash);
     if(!match)return;
-    open(match[1],match[2]?'2026년 12월 '+(match[2]==='pine'?'서산 더파인 편':'전국판')+' PDF':'');
+    open(match[1],match[2]?'2026년 12월 '+(match[2]==='pine'?'더 파인 월요 파크골퍼 클럽':'전국판')+' PDF':'');
   }
   addEventListener('hashchange',deepLink);deepLink();
 })();

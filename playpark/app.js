@@ -94,7 +94,7 @@ A('.copyhome').forEach(b=>b.onclick=()=>{b.closest('dialog')?.close();clip(issue
 A('[data-share]').forEach(b=>b.onclick=async()=>{
  const url=isNationalIssue(b.dataset.share)?b.dataset.share:b.dataset.share?issueURL:Q('meta[property="og:url"]').content;
  const title=isNationalIssue(b.dataset.share)?'플레이파크 12월호 · 서산의 월요일, 평창의 한 끼':b.dataset.share?'플레이파크 매거진 12월 창간호 · 둘 다 61타, 왜 한 사람만 우승했을까?':document.title;
- const message=isNationalIssue(b.dataset.share)?'서산의 월요일, 평창의 한 끼. 더파인월요클럽 결선과 실전 노트, 전국 구장 소식까지 플레이파크 12월호 72쪽을 무료로 읽어 보세요.':b.dataset.share?'우리 모임이라면 같은 61타, 누가 우승일까요? 평창의 승부와 1m 퍼팅 연습, 월례회 조 편성표까지 함께 보세요.':document.body.dataset.story==='seosan'?'더 파인 월요 파크골퍼 클럽의 첫 리그와 동호회 이야기를 만나보세요.':document.body.dataset.story==='club'?'우리 동호회는 동타가 나오면 어떻게 하나요? 평창과 대구 수성의 월례대회 이야기입니다.':'';
+ const message=isNationalIssue(b.dataset.share)?'서산의 월요일, 평창의 한 끼. 더파인 월요 파크골프클럽 결선과 실전 노트, 전국 구장 소식까지 플레이파크 12월호 72쪽을 무료로 읽어 보세요.':b.dataset.share?'우리 모임이라면 같은 61타, 누가 우승일까요? 평창의 승부와 1m 퍼팅 연습, 월례회 조 편성표까지 함께 보세요.':document.body.dataset.story==='seosan'?'더파인 월요 파크골프클럽의 첫 리그와 동호회 이야기를 만나보세요.':document.body.dataset.story==='club'?'우리 동호회는 동타가 나오면 어떻게 하나요? 평창과 대구 수성의 월례대회 이야기입니다.':'';
  if(navigator.share)try{await navigator.share({title,url,...(message?{text:message}:{})});return}catch(er){if(er.name==='AbortError')return}
  await clip(url,'링크를 복사했습니다. 카톡이나 밴드에 붙여 넣으세요.');
 });

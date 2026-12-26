@@ -1,153 +1,151 @@
 {
   "date": "2026-12-26",
-  "question": "한 사람의 기억을 어떻게 다음 세대의 자산으로 남길까?",
-  "lead": "가족의 대화에서 시작해 구술 기록, 편집·출판, 지역사회 공유까지 이어지는 국내외 6개국 사례를 골랐다. 디어 시니어의 기록·공감·전승 세 축을 실제 활동과 연결해 본다.",
+  "question": "오늘도, 우리에게는 들려줄 이야기가 있다.",
+  "lead": "나이와 국경을 넘어 만난 열 사람의 이야기. 늦게 시작한 꿈, 오래 간직한 가족의 기억, 이웃에게 건넨 작은 마음을 함께 읽는다. 해외 기사는 원문을 바탕으로 한국어로 요약·재구성했다.",
   "items": [
     {
       "regions": [
         "한국"
       ],
-      "category": "글로벌",
-      "status": "작품 공개",
-      "title": "어르신 이야기 110편, 기록 작가가 책으로 엮다",
-      "brief": "한국노인인력개발원 인생이야기 기록 작가단, 회고록·자서전 110편 공개",
-      "fact": "한국출판문화산업진흥원은 12월 16일 한국노인인력개발원의 기록 작가단 작품 110편을 PDF로 열람할 수 있다고 안내했다. 무단 복제·배포 및 상업적 이용은 금지된다.",
-      "action": "글쓰기가 어려운 분도 구술로 참여하게 하고, 편집·저작권·공개범위를 개별 확인하는 절차를 설계한다.",
-      "dateLabel": "게시 12.16 / 독서IN 재안내 12.21",
-      "source": "한국출판문화산업진흥원",
-      "url": "https://k.pipa.kr/p/g1_6/192",
-      "support": "https://www.readin.or.kr/home/bbs/20013/bbsPostDetail.do?postIdx=12640"
+      "category": "나눔과 유산",
+      "status": "언론 보도",
+      "title": "78세 정비공의 성탄절 버킷리스트",
+      "brief": "매일 만난 사람을 수첩에 기록한 김성수 씨, 오랫동안 품었던 나눔의 꿈을 이루다.",
+      "fact": "자동차 정비공으로 30년을 일한 김성수 씨(78)는 은퇴 후 도서관에 다니고 복지관과 요양병원에서 봉사했다. 환자의 휠체어를 밀어 드리고 부탁받으면 노래도 불렀다. 10년 넘게 날마다 일기를 쓴 그는 12월 24일 오랫동안 바라던 1억 원 기부의 꿈을 이뤘다.",
+      "action": "나눔에는 저마다의 방식이 있다. 그의 일기 속 하루하루가 더 큰 울림을 준다.",
+      "dateLabel": "2026.12.24",
+      "source": "서울경제·뉴시스",
+      "url": "https://mobile.newsis.com/view/NISX20261224_0003922977",
+      "support": "https://en.sedaily.com/society/2026/12/24/retiree-78-donates-100-million-won-saved-from-pension-and"
     },
     {
       "regions": [
         "미국"
       ],
-      "category": "비즈니스",
-      "status": "운영사 사례",
-      "title": "말로 남긴 이야기가 책과 원래 목소리로",
-      "brief": "Remento, 녹음에서 글로 변환하고 책에 원음·영상 QR 연결",
-      "fact": "Remento의 12월 웨비나는 가족이 이야기를 기록해 함께 읽을 수 있는 책으로 만드는 이용 사례를 소개했다. 인쇄된 책의 QR로 원래 녹음·영상을 찾아가는 방식이다. 고객 경험은 운영사 소개이며 효과 통계는 아니다.",
-      "action": "텍스트와 음성 원본을 함께 보존하고, 필자가 결과물을 확인·수정할 수 있도록 한다. QR은 장기 접근과 내보내기 방식도 고려한다.",
-      "dateLabel": "2026년 12월 웨비나 / 확인 12.26",
-      "source": "Remento",
-      "url": "https://www.remento.co/journal/a-gift-that-lasts-beyond-the-holidays-december-2026-webinar-insights"
+      "category": "삶과 도전",
+      "status": "인터뷰",
+      "title": "91세 윤영주 씨가 다시 춤을 추는 이유",
+      "brief": "서울에서 피아노를 치던 소녀, 남편과 사별한 뒤 70대에 볼룸댄스를 배우다.",
+      "fact": "서울에서 자란 윤영주(Young Ju Yun) 씨는 캘리포니아로 이주해 남편과 52년을 함께 살았다. 2008년 사별한 뒤 오래전 부부가 함께 다니던 무도장을 다시 찾아 춤을 배웠고, 경연에도 나섰다. 91세인 지금도 매일 연습하며 새로운 것을 배우는 기쁨을 전한다.",
+      "action": "그리움을 없애지 않아도, 새로운 하루를 열 수 있다.",
+      "dateLabel": "2026.12.14",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/a-new-start-after-60-ballroom-dancing-72"
     },
     {
       "regions": [
         "캐나다"
       ],
-      "category": "라이프스타일",
-      "status": "프로그램 일정",
-      "title": "인생 이야기를 손으로 접어 만든 책 한 권",
-      "brief": "온타리오 Beloved Remembered, 7회 손책 워크숍·선택적 녹음",
-      "fact": "ReDefine Arts는 2026년 10월~2027년 2월 노년층을 위한 손책·스토리텔링 과정을 운영 일정으로 안내한다. 12월 9일 회차와 2월 19일 전시·공동식사 일정이 있다. 온타리오 정부의 시니어 커뮤니티 보조금으로 무료 제공한다.",
-      "action": "한 번의 발표보다 7회 정도의 작은 창작 과정과 완성 후 공유 선택권을 설계한다. 전시 참여는 필자 선택으로 둔다.",
-      "dateLabel": "12.09 회차 예정표 / 2027.02.19 전시 예정",
-      "source": "ReDefine Arts",
-      "url": "https://redefinearts.ca/projects/beloved-remembered",
-      "support": "https://redefinearts.ca/blog/beloved-remembered-registration"
+      "category": "가족과 관계",
+      "status": "지역 언론 인터뷰",
+      "title": "빵 포장지로 만든 할머니의 눈송이",
+      "brief": "셰리 화이트호크가 기억하는 크리스마스에는 비싼 선물 대신 할머니의 손길이 있었다.",
+      "fact": "캐나다 요크턴의 셰리 화이트호크는 어린 시절 원주민 공동체에서 조부모와 보낸 크리스마스를 떠올렸다. 할머니는 빵을 싸던 종이로 눈송이 장식을 만들고, 가족 모두가 작은 간식을 나눌 수 있도록 했다. 세월이 지나도 셰리에게 가장 소중한 기억은 그 정성이었다.",
+      "action": "가족에게 남는 선물은 가격표가 아니라 함께한 장면일 때가 많다.",
+      "dateLabel": "2026.12.25",
+      "source": "SaskToday / GX94 Radio",
+      "url": "https://www.gx94radio.com/2026/12/25/grandma-sherrys-christmas-memories-recall-a-season-of-simplicity-love/"
     },
     {
       "regions": [
         "한국"
       ],
-      "category": "글로벌",
-      "status": "출간 완료",
-      "title": "강화 13명 이야기, 지역의 생활사가 되다",
-      "brief": "강화군 두 번째 생애 구술집 출간, 도서관·학교 배포 계획",
-      "fact": "강화군은 11월 27일 『강화, 그 특별한 이야기』 두 번째 출판기념회를 열었다고 11월 30일 밝혔다. 올해 13명, 지난해 책 15명의 구술 기록이 각각 실렸다. 관내 공공시설과 학교에 배포할 계획이다.",
-      "action": "개인 회고록을 지역 산업·생활문화의 기록으로 연결하되, 실명과 사진 공개 동의 및 도서관과의 배포 협의를 구분한다.",
-      "dateLabel": "기념회 11.27 / 발표 11.30",
-      "source": "강화군",
-      "url": "https://www.ganghwa.go.kr/main/bbs/bbsMsgDetail.do?bcd=report&msg_seq=23505",
-      "support": "https://www.ghnp.kr/news/articleView.html?idxno=30720"
-    },
-    {
-      "regions": [
-        "일본"
-      ],
-      "category": "비즈니스",
-      "status": "사례 소개",
-      "title": "자기 삶을 함께 정리하는 자분시 전문가",
-      "brief": "자분시 활용 추진협의회, 자기 역사 작성 경험과 절차 소개",
-      "fact": "일본 자분시 활용 추진협의회는 12월 9일 요미우리신문의 12월 5일 기사에 협력했다고 밝혔다. 자분시 활용 어드바이저가 편집한 책과 작성 절차가 소개됐다.",
-      "action": "인생사를 편집할 때 경력과 업적보다 당사자가 어떤 모습과 가치로 남고 싶은지를 먼저 묻는 질문 체계를 마련한다.",
-      "dateLabel": "보도 12.05 / 협의회 안내 12.09",
-      "source": "일반사단법인 자분시활용추진협의회",
-      "url": "https://jibun-shi.org/info/20261205yomiurishinbun/"
-    },
-    {
-      "regions": [
-        "영국"
-      ],
-      "category": "글로벌",
-      "status": "모집·계획",
-      "title": "구술 기록 자원봉사자와 디지털 아카이브",
-      "brief": "Age UK Lancashire, 창립 85주년 계기 기록·전시 기획",
-      "fact": "Age UK Lancashire의 자원봉사 안내는 2026년 6월~2027년 5월 고령자 구술 기록, 디지털 아카이브, 영화와 전시를 계획한다. 2일 교육, 동의 및 비밀보호 지침을 강조한다. 개별 결과물의 완성 실적은 이 안내에서 제시하지 않는다.",
-      "action": "듣는 사람에게 인터뷰 기술과 동의 교육을 제공해 스토리 수집·편집·전시 등 역할을 나눌 수 있다.",
-      "dateLabel": "85주년 12.11 / 공식 안내 확인 12.26",
-      "source": "Age UK Lancashire",
-      "url": "https://www.ageuk.org.uk/lancashire/get-involved/volunteer/community-health-volunteering/heritage-research--oral-history-volunteer/"
-    },
-    {
-      "regions": [
-        "호주"
-      ],
-      "category": "글로벌",
-      "status": "발간 사례",
-      "title": "100명의 시니어가 짧은 이야기책 작가로",
-      "brief": "뉴사우스웨일스 Seniors’ Stories 12권 발간, 다언어 및 오디오북 계획",
-      "fact": "11월 9일 NSW 정부는 100명의 시니어 작가가 참여한 Seniors’ Stories 12권을 발표했다. 2013년부터 1,200편의 이야기를 모았으며 일부 작품은 작가 모국어로 번역했다. 디지털판과 오디오북 제공도 안내했다.",
-      "action": "글쓰기 워크숍과 도서관 배포, 다언어 및 음성 콘텐츠를 함께 기획하면 읽고 쓰는 방식의 선택 폭을 넓힐 수 있다.",
-      "dateLabel": "기초 사례 발표 11.09",
-      "source": "NSW 정부",
-      "url": "https://www.nsw.gov.au/ministerial-releases/gripping-adventures-and-words-of-wisdom-come-to-life-seniors-stories"
+      "category": "삶과 도전",
+      "status": "기관 보도자료",
+      "title": "98세 표정자 어르신의 첫 AI 그림",
+      "brief": "처음 만난 인공지능으로 그림을 만들고, 주변 사람들에게 보여주다.",
+      "fact": "관악구에 사는 표정자 씨(98)는 서울AI재단 교육에서 처음 인공지능을 접했다. 직접 그림을 만들어 지인들과 나누면서 새 즐거움을 발견했다. 앞으로도 배움을 계속하고 싶다는 뜻을 전했다.",
+      "action": "새로운 것을 배운다는 것은 누군가에게 보여주고 싶은 내 이야기가 하나 더 생긴다는 뜻이다.",
+      "dateLabel": "2026.12.18",
+      "source": "서울AI재단",
+      "url": "https://saif.or.kr/press/3134",
+      "support": "https://www.koreatimes.co.kr/southkorea/education/20261218/98-year-old-seoul-resident-finds-new-ways-to-learn-and-create-with-ai"
     },
     {
       "regions": [
         "미국"
       ],
-      "category": "라이프스타일",
-      "status": "연례 캠페인",
-      "title": "명절에 선물 대신 가족의 목소리를 남긴다",
-      "brief": "StoryCorps Great Thanksgiving Listen, 세대 간 대화를 녹음",
-      "fact": "StoryCorps는 가족·친구·존경하는 사람의 이야기를 녹음하는 연례 캠페인을 운영한다. 무료 녹음 도구를 제공하고, 공개 범위를 선택하도록 안내한다. 2026년 10월 1일 캠페인 소식과 12월 기록 사례가 있다.",
-      "action": "가족이 함께 모이는 날, 질문 세 개로 시작해 상대가 원할 때만 녹음·공유한다. 공개 대신 가족 소장도 의미 있는 완성으로 인정한다.",
-      "dateLabel": "캠페인 안내 10.01 / 아카이브 12.01 기록",
-      "source": "StoryCorps",
-      "url": "https://storycorps.org/discover/the-great-thanksgiving-listen/",
-      "support": "https://archive.storycorps.org/interviews/great-thanksgiving-listen-1196/"
+      "category": "가족과 관계",
+      "status": "언론 인터뷰",
+      "title": "66년 만에 다시 도착한 크리스마스 카드",
+      "brief": "아홉 살 때 세계의 편지를 받았던 도로시, 75세가 되어 다시 안부를 받다.",
+      "fact": "1960년 병을 앓던 미국 소녀 도로시 리지웨이에게 각지에서 카드가 도착했다. 66년 뒤인 올해, 그녀의 안부를 묻는 새 카드들이 도착했다. 도로시는 어린 시절의 편지를 함께 열었던 언니 곁에서 이번에도 편지를 한 장씩 읽었다.",
+      "action": "오랜 시간이 흘러도 누군가 나를 기억한다는 마음은 새롭다.",
+      "dateLabel": "2026.12.25",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/lifestyle/2026/12/25/kid-she-got-500000-christmas-cards-75-shes-getting-new-ones/"
+    },
+    {
+      "regions": [
+        "한국"
+      ],
+      "category": "가족과 관계",
+      "status": "현장 보도",
+      "title": "아흔 살 김인재 씨가 산타를 안아 준 날",
+      "brief": "칠곡의 주간보호센터에서 기다리던 선물과 가족 앞 합창이 펼쳐지다.",
+      "fact": "크리스마스날 경북 칠곡의 섬김힐링주간보호센터에서 김인재 씨(90)는 선물 꾸러미를 받은 뒤 산타를 꼭 안았다. 참석한 어르신들은 함께 웃고 박수를 쳤으며, 가족들 앞에서 한 해 동안 연습한 합창을 선보였다.",
+      "action": "설렘을 느끼고 사랑하는 사람 앞에서 무대에 서는 기쁨에는 나이 제한이 없다.",
+      "dateLabel": "2026.12.25",
+      "source": "국민일보",
+      "url": "https://www.kmib.co.kr/en/article/20261225500134"
+    },
+    {
+      "regions": [
+        "캐나다"
+      ],
+      "category": "삶과 도전",
+      "status": "지역 언론 인터뷰",
+      "title": "86세 톰, 아내에게 쓴 인생책 다음엔 두 번째 석사",
+      "brief": "회고록을 마친 은퇴 교사가 자신의 뿌리를 찾아 다시 공부하다.",
+      "fact": "캐나다의 은퇴 교사 톰 라이언스(86)는 아내와 함께한 삶을 후손에게 남기려고 회고록을 썼다. 다음 도전은 아일랜드 유니버시티 칼리지 코크의 게일 문학·문화 온라인 석사 과정이었다. 우수 성적으로 학위 수여 통지를 받고 직접 학사모 사진을 남겼다. 공식 학위수여식은 2027년 3월 예정이다.",
+      "action": "지나온 삶을 기록한 뒤에도 아직 알아가고 싶은 세계가 남아 있다.",
+      "dateLabel": "2026.12.08",
+      "source": "BarrieToday",
+      "url": "https://www.barrietoday.com/local-news/local-man-earns-masters-degree-with-first-class-honours-at-86-13102556"
     },
     {
       "regions": [
         "일본"
       ],
-      "category": "비즈니스",
-      "status": "서비스 운영 안내",
-      "title": "회의록 전문기업이 개인 생애사 제작까지",
-      "brief": "기지로쿠센터, 면담→녹취·집필→교정→제본을 지원",
-      "fact": "일본 기지로쿠센터는 구술 인터뷰로 원고를 만들고 고객 교정을 거쳐 인쇄·제본 및 납품하는 서비스를 안내한다. 사진·일기·편지 등 자료를 활용하며 내용과 체재에 맞춰 견적을 제공한다.",
-      "action": "원고 작성 부담을 낮추는 편집 지원을 차별화하되, 인터뷰·편집·제본 시간과 비용을 항목별 산정한다. 실제 매출·수익은 확인 자료에 없다.",
-      "dateLabel": "서비스 안내 확인 12.26",
-      "source": "기지로쿠센터",
-      "url": "https://mojiokoshi.gijiroku-center.co.jp/history/"
+      "category": "삶과 도전",
+      "status": "당사자 인터뷰",
+      "title": "72세 고바야시 가오루의 첫 개인전",
+      "brief": "68세 첫 그림책, 72세 두 번째 책과 오래 꿈꿨던 전시.",
+      "fact": "그림을 가르쳐 온 일본의 고바야시 가오루 씨는 딸과 함께했던 시간을 추억하며 68세에 첫 그림책을 냈다. 올해 72세에 두 번째 그림책을 펴냈고 9월 첫 개인전을 열었다. 오랫동안 좋아했던 그림으로 자신의 이야기를 사람들과 나눌 수 있게 됐다.",
+      "action": "어릴 때 마음속에 품었던 꿈은 나중에 새로운 형태로 꽃필 수 있다.",
+      "dateLabel": "2026.12.18",
+      "source": "소피아 커뮤니케이션즈(당사자 인터뷰)",
+      "url": "https://note.com/sofia0513/n/n0538fd25b365"
     },
     {
       "regions": [
-        "호주"
+        "한국"
       ],
-      "category": "라이프스타일",
-      "status": "참여 모집",
-      "title": "환자와 돌봄 경험이 의료 교육 자료로",
-      "brief": "Monash, 의료 경험 디지털 도서관 인터뷰 모집",
-      "fact": "모나시대·국가건강노화센터는 18세 이상 당사자·가족·돌봄자 등의 의료 경험을 모으는 디지털 라이브러리 연구에 12월 31일까지 참여자를 모집한다. 안내상 30~60분 인터뷰, 감사의 표시로 20호주달러 상품권을 제공한다. 시니어만 대상인 사업은 아니다.",
-      "action": "생활 속 돌봄 경험도 당사자가 동의하면 다음 세대를 위한 교육 소재가 될 수 있다. 건강·가족정보는 특히 별도 공개 동의를 받는다.",
-      "dateLabel": "모집 마감 12.31 / 확인 12.26",
-      "source": "Monash University / NCHA",
-      "url": "https://www.monash.edu/medicine/national-centre-for-healthy-ageing/community-and-resources-hub/consumer-involvement-and-engagement-opportunities"
+      "category": "나눔과 유산",
+      "status": "언론 보도",
+      "title": "바늘과 실로 이어 온 17년의 마음",
+      "brief": "74세 예 씨, 배냇저고리와 카네이션을 손수 만들며 이웃을 돕다.",
+      "fact": "서울 양천구에서 74세 예 씨는 손바느질을 통해 배냇저고리와 카네이션, 생활용품 주머니 등을 만들며 17년 넘게 꾸준히 봉사했다. 지난 12월 3일 자원봉사자의 날 행사에서 오랜 봉사를 기려 명장 메달을 받았다.",
+      "action": "잘하는 일 하나를 오래 나누면 그것이 한 사람의 삶을 설명하는 이야기가 된다.",
+      "dateLabel": "2026.12.05 보도 / 12.03 시상",
+      "source": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261204_0003896816"
+    },
+    {
+      "regions": [
+        "싱가포르"
+      ],
+      "category": "나눔과 유산",
+      "status": "언론 인터뷰",
+      "title": "90세 라트남이 저녁마다 이웃의 문을 두드리는 이유",
+      "brief": "어릴 적 서로의 집을 오가던 동네를 기억하며 오늘의 이웃을 만난다.",
+      "fact": "싱가포르 토아파요의 라트남 페리오사미(Ratnam Periowsamy)는 지팡이를 짚고 이웃을 찾아 안부를 묻는다. 주민들이 모여 게임하고 이야기할 기회도 만들며 다른 자원봉사자에게 경험을 전한다. 어린 시절 문을 열어 둔 마을의 정을 오늘의 동네에서도 나누고 싶다는 뜻이다.",
+      "action": "한 번의 안부가 누군가의 하루에 오래 남을 수 있다.",
+      "dateLabel": "2026.11.09 보도(기억할 이야기)",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/singapore/singaporean-of-the-year-finalist-at-90-she-still-knocks-on-doors-to-draw-out-lonely-elderly?ai-allowed=1"
     }
   ],
-  "decision": "기록은 필자의 목소리로, 공감은 함께 듣고 읽으며, 전승은 당사자가 원하는 방식으로. 좋은 콘텐츠보다 먼저 좋은 경청과 공개 선택권을 설계한다.",
-  "coverage": "6개국 10건. 12월 신규·진행 자료와 11월 및 이전의 검증 가능한 기반 사례를 구분해 선정했다. 해외 원문은 한국어로 요약·해설했다."
+  "decision": "평범한 일상의 기억이 바로 디어 시니어의 이야기다. 오늘, 당신은 어떤 기억을 누군가에게 들려주고 싶은가요?",
+  "coverage": "국내 4편·해외 6편. 최근 보도와 다시 읽을 가치가 있는 실제 인물의 인터뷰를 엄선했다. 해외 원문은 사실을 바탕으로 한국어로 요약·재구성했으며 원문 링크를 표시한다."
 }

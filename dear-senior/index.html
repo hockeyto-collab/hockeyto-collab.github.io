@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fffefa">
-<meta name="description" content="사단법인 시니어라이프의 디어 시니어. 기억을 기록하고 이야기를 나누며 다음 세대의 자산으로 잇는 시니어 스토리 플랫폼. 글로벌 데일리 리서치와 원고 기록.">
+<meta name="description" content="사단법인 시니어라이프의 디어 시니어. 기억을 기록하고 이야기를 나누며 다음 세대의 자산으로 잇는 시니어 스토리 플랫폼. 국내외 실제 삶의 이야기와 원고 기록.">
 <title>디어 시니어 | 사단법인 시니어라이프</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='11' r='8' fill='%23e78c40'/%3E%3Cpath d='M2 14Q18 15 24 28Q30 15 46 14V33Q32 35 24 44Q12 35 2 33Z' fill='%23175a56'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="design.css?v=20261226-dear-research">
@@ -25,7 +25,7 @@
 <a class="skip" href="#main">본문 바로가기</a>
 <header id="top"><div class="wrap mast">
  <a class="brand" href="#top" aria-label="디어 시니어 첫 화면"><svg aria-hidden="true"><use href="#mark"/></svg><span>디어 시니어<small>사단법인 시니어라이프</small></span></a>
- <nav id="nav" aria-label="주 메뉴"><a href="#join">내 이야기 쓰기</a><a href="#neighbors">이야기 공동체</a><a href="#legacy">세대 잇기</a><a href="#meetings">모임과 행사</a><a href="#research">데일리 리서치</a></nav>
+ <nav id="nav" aria-label="주 메뉴"><a href="#join">내 이야기 쓰기</a><a href="#neighbors">이야기 공동체</a><a href="#legacy">세대 잇기</a><a href="#meetings">모임과 행사</a><a href="#research">오늘의 이야기</a></nav>
  <div class="tools"><div class="sizeTools" role="group" aria-label="글자 크기"><button data-size="small" aria-pressed="false">작게</button><button data-size="normal" aria-pressed="true">보통</button><button data-size="large" aria-pressed="false">크게</button></div>
  <button class="mine" id="mine"><svg class="i" aria-hidden="true"><use href="#folder"/></svg>내 책장<span id="hasDraft" hidden></span></button>
  <button class="square" id="toggle" type="button" aria-label="메뉴 열기" aria-controls="nav" aria-expanded="false"><svg class="i"><use href="#menu"/></svg></button></div>
@@ -38,7 +38,7 @@
    <h1 id="headline">당신의 이야기를<br>들려주세요<span>.</span></h1>
    <p>오늘 있었던 일, 문득 떠오른 생각.<br>한두 줄도 좋습니다. 편하게 적어 보세요.</p>
    <div class="cta"><button class="btn primary" data-write="text"><svg class="i" aria-hidden="true"><use href="#pencil"/></svg>내 이야기 쓰기</button>
-   <a class="btn ivory" href="#about">디어 시니어 소개</a><a class="btn ivory ds-hero-research" href="#research">데일리 리서치</a></div>
+   <a class="btn ivory" href="#about">디어 시니어 소개</a><a class="btn ivory ds-hero-research" href="#research">오늘의 이야기</a></div>
   </div></div>
  </section>
  <section class="storyArea" id="about">
@@ -66,19 +66,19 @@
   </div>
  </section>
  <section id="research" class="ds-research" aria-labelledby="dr-heading"><div class="wrap">
-  <div class="eyebrow">글로벌 사례 · 비즈니스 · 라이프스타일</div>
-  <div class="dr-headingrow"><div><h2 id="dr-heading">디어 시니어 데일리 리서치</h2><p class="dr-intro">세계의 기억 기록, 이야기 공동체, 세대 간 자산화 사례를 원문에 근거해 한국어로 읽고 연결합니다.</p></div><a href="?date=20261226#research" class="btn ivory small" id="dr-share" hidden>오늘자 고정 링크</a></div>
-  <div id="dr-loading" role="status">리서치를 불러오는 중입니다.</div>
+  <div class="eyebrow">국내외 실제 삶의 이야기 · 한국어 요약</div>
+  <div class="dr-headingrow"><div><h2 id="dr-heading">디어 시니어 오늘의 스토리 10</h2><p class="dr-intro">우리가 함께 읽고 싶은 실제 사람들의 삶, 도전, 관계와 나눔의 이야기를 매일 열 편 소개합니다.</p></div><a href="?date=20261226#research" class="btn ivory small" id="dr-share" hidden>오늘자 고정 링크</a></div>
+  <div id="dr-loading" role="status">오늘의 이야기를 불러오는 중입니다.</div>
   <div id="dr-content" hidden>
    <div class="dr-edition"><time id="dr-date"></time><a href="#research" id="dr-latest" hidden>최신호 보기</a><h3 id="dr-question"></h3><p id="dr-lead"></p></div>
-   <h3 class="dr-subhead">오늘 주목할 TOP 3</h3><div class="dr-top" id="dr-top"></div>
-   <div class="dr-decision"><b>오늘의 연구 시사점</b><p id="dr-decision"></p></div>
-   <div class="dr-listhead"><h3 class="dr-subhead">오늘의 원문 사례 <span id="dr-count"></span></h3><div id="dr-filter" class="dr-filter" role="group" aria-label="분야별 보기"></div></div>
+   <h3 class="dr-subhead">마음에 남는 TOP 3</h3><div class="dr-top" id="dr-top"></div>
+   <div class="dr-decision"><b>오늘 마음에 남는 한마디</b><p id="dr-decision"></p></div>
+   <div class="dr-listhead"><h3 class="dr-subhead">오늘의 이야기 <span id="dr-count"></span></h3><div id="dr-filter" class="dr-filter" role="group" aria-label="주제별 보기"></div></div>
    <div id="dr-items"></div><p id="dr-coverage" hidden></p>
   </div>
-  <div id="dr-archive" hidden><h3 class="dr-subhead">날짜별 리서치</h3><ul id="dr-dates"></ul><button id="dr-more" class="btn ivory small" hidden>이전 리서치 더 보기</button></div>
-  <noscript><p>자바스크립트를 켜면 사례를 볼 수 있습니다. <a class="link" href="research/20261226.json">첫호 원본 데이터</a></p></noscript>
-  <p class="dr-research-note">공개 리서치에는 출처가 확인된 외부 사례와 연구 관점만 담습니다. 디어 시니어의 원고·사진·연락처 등의 개인자료와는 별도입니다.</p>
+  <div id="dr-archive" hidden><h3 class="dr-subhead">날짜별 이야기</h3><ul id="dr-dates"></ul><button id="dr-more" class="btn ivory small" hidden>이전 이야기 더 보기</button></div>
+  <noscript><p>자바스크립트를 켜면 이야기를 읽을 수 있습니다. <a class="link" href="research/20261226.json">첫호 원본 데이터</a></p></noscript>
+  <p class="dr-research-note">공개 기사·인터뷰에 나온 실제 이야기의 한국어 요약입니다. 원문은 각 출처에서 확인할 수 있습니다. 디어 시니어 참여자의 비공개 원고·사진·연락처와는 별도입니다.</p>
  </div></section>
  <div id="join">
  <section class="ds-path" id="ds-process" aria-labelledby="ds-process-title">
@@ -158,7 +158,7 @@
 </main>
 <footer><div class="wrap foot">
  <div><div class="brand"><svg aria-hidden="true"><use href="#mark"/></svg>디어 시니어</div><p>사단법인 시니어라이프</p></div>
- <div class="footActions"><a href="https://hockeyto-collab.github.io/slb.github.io/">시니어라이프비즈니스 홈페이지</a><a href="#research">데일리 리서치</a><a href="#faq">자주 묻는 질문</a><a href="https://dear-senior-life.hockeychoi.chatgpt.site/editor">편집실 로그인</a><button id="privacyBtn">원고와 개인정보 안내</button><a href="#top">맨 위로</a></div>
+ <div class="footActions"><a href="https://hockeyto-collab.github.io/slb.github.io/">시니어라이프비즈니스 홈페이지</a><a href="#research">오늘의 이야기</a><a href="#faq">자주 묻는 질문</a><a href="https://dear-senior-life.hockeychoi.chatgpt.site/editor">편집실 로그인</a><button id="privacyBtn">원고와 개인정보 안내</button><a href="#top">맨 위로</a></div>
 </div></footer>
 <dialog id="popup" aria-labelledby="popTitle"><div class="popTop"><h2 id="popTitle"></h2><button class="square exit" aria-label="닫기" data-close><svg class="i"><use href="#close"/></svg></button></div><div class="popBody" id="popBody"></div></dialog>
 <dialog id="editor" aria-labelledby="edTitle">
@@ -216,6 +216,6 @@
 <script src="email.js?v=3"></script>
 <script src="app.js?v=4"></script>
 <script src="voice.js?v=3"></script>
-<script defer src="research/news.js?v=20261226"></script>
+<script defer src="research/news.js?v=20261226-story"></script>
 </body>
 </html>

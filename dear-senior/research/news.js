@@ -1,6 +1,6 @@
 'use strict';
 (()=>{
- const $=id=>document.getElementById(id), types=['글로벌','비즈니스','라이프스타일'];
+ const $=id=>document.getElementById(id), types=['삶과 도전','가족과 관계','나눔과 유산'];
  const el=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!=null)n.textContent=value;return n};
  const anchor=(href,text,cls)=>{const a=el('a',cls,text);a.href=href;return a};
  const digits=iso=>iso.replace(/-/g,''), display=iso=>iso.replace(/-/g,'. ')+'.';
@@ -17,7 +17,7 @@
    items.forEach((item,i)=>{
     const art=el('article','dr-item');art.id='dr-case-'+(i+1);
     const meta=el('div','dr-meta',String(i+1).padStart(2,'0')+' · '+item.category);meta.append(el('small','',item.regions.join(' · ')),el('small','',item.status));
-    const body=el('div');const analysis=el('p','dr-analysis');analysis.append(el('b','','디어 시니어 연구 관점'),document.createTextNode(item.action));
+    const body=el('div');const analysis=el('p','dr-analysis');analysis.append(el('b','','핵심 메시지'),document.createTextNode(item.action));
     const links=el('div','dr-links');links.append(el('span','',item.source+' · '+item.dateLabel),source(item));if(item.support)links.append(source(item,true));
     body.append(el('h4','',item.title),el('p','',item.fact),analysis,links);art.append(meta,body);$('dr-items').append(art);
     if(i<3){const a=anchor('#'+art.id,'','dr-pick');a.append(el('span','dr-badge','TOP '+(i+1)+' · '+item.regions.join(' · ')),el('h4','',item.title),el('p','',item.brief));a.addEventListener('click',()=>filter('전체'));$('dr-top').append(a)}
@@ -30,16 +30,16 @@
    rows.sort((a,b)=>b.date.localeCompare(a.date));
    const req=new URLSearchParams(location.search).get('date'), row=req===null?rows[0]:rows.find(r=>digits(r.date)===req);
    archive(rows,row?.date);
-   if(!row){$('dr-loading').replaceChildren('발행된 리서치를 찾지 못했습니다. ',anchor('?'+ '#research','최신호 보기','link'));return}
+   if(!row){$('dr-loading').replaceChildren('발행된 이야기를 찾지 못했습니다. ',anchor('?'+ '#research','최신호 보기','link'));return}
    const issue=await load(digits(row.date));
    if(issue.date!==row.date||!issue.question||!issue.lead||!issue.decision||!Array.isArray(issue.items)||!issue.items.length||issue.items.length>10||!issue.items.every(i=>types.includes(i.category)&&Array.isArray(i.regions)&&i.regions.length&&i.title&&i.brief&&i.fact&&i.action&&i.source&&i.dateLabel&&i.status&&i.url))throw Error('Invalid issue');
    $('dr-date').dateTime=issue.date;$('dr-date').textContent=display(issue.date)+' 발행';
    $('dr-question').textContent=issue.question;$('dr-lead').textContent=issue.lead;$('dr-decision').textContent=issue.decision;
    if(issue.coverage){$('dr-coverage').textContent=issue.coverage;$('dr-coverage').hidden=false}
-   $('dr-share').href=dateLink(row.date);$('dr-share').textContent='이 날짜의 리서치 링크';$('dr-share').hidden=false;
+   $('dr-share').href=dateLink(row.date);$('dr-share').textContent='이 날짜의 이야기 링크';$('dr-share').hidden=false;
    $('dr-latest').href='?'+ '#research';$('dr-latest').hidden=row.date===rows[0].date;
    list(issue.items);$('dr-content').hidden=false;$('dr-loading').hidden=true;
    if(/^#dr-case-\d+$/.test(location.hash))requestAnimationFrame(()=>$(location.hash.slice(1))?.scrollIntoView());
  }
- main().catch(()=>{$('dr-loading').replaceChildren('리서치를 불러오지 못했습니다. ',anchor(location.href,'다시 시도','link'))});
+ main().catch(()=>{$('dr-loading').replaceChildren('이야기를 불러오지 못했습니다. ',anchor(location.href,'다시 시도','link'))});
 })();

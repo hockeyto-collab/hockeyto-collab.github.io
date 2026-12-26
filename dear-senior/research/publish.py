@@ -1,10 +1,10 @@
-"""Validate one public Dear Senior research issue, then upsert the date archive."""
+"""Validate one public Dear Senior story issue, then upsert the date archive."""
 from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
 import json
 import sys
-CATEGORIES={"글로벌","비즈니스","라이프스타일"}
+CATEGORIES={"삶과 도전","가족과 관계","나눔과 유산"}
 def valid(x):return isinstance(x,str) and bool(x.strip())
 def link(x):
     if not valid(x):return False
@@ -17,7 +17,7 @@ def main():
     path=Path(sys.argv[1]);data=json.loads(path.read_text(encoding="utf-8"))
     day=date.fromisoformat(data["date"]);check(path.name==day.strftime("%Y%m%d")+".json","Incorrect date filename")
     check(all(valid(data.get(k)) for k in ("question","lead","decision")),"Missing article copy")
-    items=data.get("items",[]);check(isinstance(items,list) and 1<=len(items)<=10,"Only verified 1–10 cases")
+    items=data.get("items",[]);check(isinstance(items,list) and 1<=len(items)<=10,"Only verified 1–10 stories")
     if len(items)<10:check(valid(data.get("coverage")),"Explain coverage gaps")
     check(len(set(i["url"] for i in items))==len(items),"Duplicate primary sources")
     for i in items:
@@ -32,5 +32,5 @@ def main():
     rows.sort(key=lambda r:r["date"],reverse=True)
     check(len(set(r["date"] for r in rows))==len(rows),"Duplicate dates")
     manifest.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print("Validated",data["date"],len(items),"cases")
+    print("Validated",data["date"],len(items),"stories")
 if __name__=="__main__":main()

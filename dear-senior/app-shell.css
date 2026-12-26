@@ -1,0 +1,113 @@
+/* Dear Senior app shell. Original editor, dialogs and publishing components retain their own design. */
+:root{--ds-tab-height:76px;--ds-edge:18px}
+html:has(body.ds-app){scroll-padding-top:16px;scroll-behavior:auto}
+body.ds-app{background:#f8faf6;padding-bottom:calc(var(--ds-tab-height) + env(safe-area-inset-bottom,0px));min-height:100dvh;letter-spacing:-.025em}
+.ds-app header{position:relative;z-index:12;background:#fffefa;border-color:#dbe5dc}
+.ds-app .mast{width:min(calc(100% - 36px),1040px);height:72px;min-height:64px;padding:0;gap:10px}
+.ds-app .brand{font-size:1.42rem;gap:8px;letter-spacing:-.055em}.ds-app .brand svg{height:40px;width:44px}.ds-app .brand small{font-size:.72rem;margin-top:5px;letter-spacing:0}
+.ds-app .tools{gap:7px}.ds-app .mine{min-height:44px;font-size:.96rem;padding:0 11px;gap:6px;border-radius:10px}
+.ds-app .mine .i{width:1.16em;height:1.16em;display:block}.ds-app #toggle{display:flex;width:44px;height:44px}
+.ds-app #nav{display:none;position:absolute;top:100%;right:max(12px,calc((100% - 1040px)/2));left:auto;width:min(320px,calc(100vw - 24px));padding:14px 16px 12px;margin:0;background:#fffefa;border:1px solid #d7e1d7;border-radius:0 0 14px 14px;box-shadow:0 14px 28px #223c2720;gap:0}
+.ds-app #nav.open{display:grid}
+.ds-app #nav a{border-top:1px solid #e1e7de;padding:12px 4px;font-size:1.04rem;min-height:44px}
+.ds-app #nav a:after{display:none}
+.ds-tools-title{font-size:.92rem;font-weight:700;color:#506a5e;margin:0 0 8px}
+.ds-app #nav .sizeTools{position:static;display:flex;padding:2px;margin-bottom:10px;inset:auto;border:1px solid #d4dfd8;border-radius:9px;white-space:normal;justify-content:stretch}.ds-app #nav .sizeTools:before{display:none;content:none}.ds-app #nav .sizeTools button{flex:1;min-height:44px;padding:4px 7px}
+.ds-app .ds-app-main{width:min(100%,920px);margin:auto;padding:clamp(14px,3vw,28px) var(--ds-edge) 12px;min-height:calc(100dvh - 148px)}
+.ds-app .ds-panel{max-width:760px;margin:0 auto}
+.ds-app .ds-panel[hidden]{display:none!important}
+.ds-app .ds-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.ds-write-home{background:transparent}
+.ds-welcome{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(105px,142px);align-items:center;gap:8px;padding:16px 14px 17px 18px;background:#f5f2e7;border:1px solid #e0e3d5;border-radius:17px;overflow:hidden}
+.ds-welcome-copy{min-width:0;position:relative;z-index:1}
+.ds-welcome img{display:block;width:100%;height:132px;object-fit:cover;object-position:78% 53%;border-radius:12px;mix-blend-mode:multiply}
+.ds-kicker{display:block;color:#4e6f5c;font-weight:700;font-size:.83rem;letter-spacing:.025em;margin-bottom:7px}
+.ds-app .ds-welcome h1{font-family:var(--serif);font-size:clamp(1.58rem,4.8vw,2.35rem);line-height:1.37;letter-spacing:-.06em;color:var(--deep);margin:0}
+.ds-app .ds-welcome p{font-size:1rem;line-height:1.55;margin-top:8px;color:#516357}
+.ds-action-card{background:#fffefa;border:1px solid #dbe5dc;border-radius:17px;padding:12px;margin-top:13px;box-shadow:0 4px 12px #19362f06}
+.ds-write-primary{display:flex;width:100%;min-height:70px;align-items:center;gap:13px;padding:13px 17px;border-radius:12px;background:#145b53;color:#fff;text-align:left;font-size:1.36rem;font-weight:700;box-shadow:0 5px 10px #0c51461b}
+.ds-write-primary:hover{background:#0b4741}.ds-write-primary>.i{width:31px;height:31px}.ds-write-primary>span:nth-child(2){flex:1;line-height:1.2}.ds-write-primary small{display:block;font-size:.88rem;line-height:1.35;font-weight:500;color:#e0f1e8;margin-top:4px}.ds-chevron{font-size:2rem;line-height:1}
+.ds-app .ds-action-label{font-size:.91rem;color:#546961;font-weight:600;margin:13px 2px 9px}
+.ds-methods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ds-methods button{min-height:73px;padding:9px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:#f3f7f2;border:1px solid #d5e3d8;border-radius:12px;color:#194b43;font-size:.99rem;font-weight:700;text-align:center;line-height:1.35;word-break:keep-all}
+.ds-methods button:hover{background:#e3eee4}.ds-methods .i{width:24px;height:24px}
+.ds-small-actions{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin:4px 0 -4px}
+.ds-small-actions .link,.ds-home-note .link{min-height:44px;padding:9px 0;font-size:.94rem;display:inline-flex;align-items:center}
+.ds-shelf-card{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:10px;align-items:center;background:#fffefa;border:1px solid #dbe5dc;border-radius:15px;padding:13px;margin-top:13px}
+.ds-shelf-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:11px;background:#e5efe4;color:#27645a}.ds-shelf-icon .i{width:25px;height:25px}
+.ds-shelf-card h3{font-size:1.13rem;line-height:1.35}.ds-shelf-card p{font-size:.9rem;line-height:1.5;margin-top:4px}
+.ds-shelf-card .btn{min-height:44px;font-size:.98rem;white-space:nowrap;padding:8px 10px;border-radius:10px}
+.ds-home-note{padding:12px 4px 0;color:#40574a;display:flex;flex-wrap:wrap;gap:0 15px;align-items:center}
+.ds-home-note p{font-size:.9rem;line-height:1.55;flex-basis:100%}.ds-home-note p strong{color:#1a4e42}
+.ds-app nav.ds-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:fixed;left:0;right:0;top:auto;bottom:0;width:min(100%,920px);margin:0 auto;padding:5px 8px calc(5px + env(safe-area-inset-bottom,0px));z-index:20;gap:3px;background:#fffefa;border:1px solid #dce5db;border-bottom:0;border-radius:16px 16px 0 0;box-shadow:0 -6px 18px #18362b0d}
+.ds-app nav.ds-tabs a{position:relative;display:flex;min-width:0;min-height:65px;flex-flow:column;align-items:center;justify-content:center;gap:4px;border:0;padding:2px 4px;font-size:.96rem;line-height:1.25;font-weight:700;color:#516c62;border-radius:11px;text-align:center;letter-spacing:-.04em;white-space:normal}
+.ds-app nav.ds-tabs a:after{display:none;content:none}
+.ds-app nav.ds-tabs a .i{width:26px;height:26px;stroke-width:1.7}
+.ds-app nav.ds-tabs a[aria-current=page]{color:#104f47;background:#e7f0e4}
+.ds-app nav.ds-tabs a[aria-current=page]:before{content:"";position:absolute;top:2px;left:calc(50% - 12px);width:24px;height:3px;border-radius:2px;background:var(--green)}
+.ds-app nav.ds-tabs a:first-child[aria-current=page] .i{fill:#d8e9db}
+.ds-app footer[hidden]{display:none!important}.ds-app footer .wrap{width:min(calc(100% - 36px),760px);padding-block:22px;gap:10px}.ds-app footer .footActions{gap:7px 16px}
+.ds-app footer .footActions>*{min-height:44px;display:inline-flex;align-items:center;font-size:.92rem}
+.ds-app .ds-panel .ds-research,.ds-app .ds-panel .storyArea{padding:0;background:transparent;border:0}
+.ds-app .ds-panel .ds-research>.wrap,.ds-app .ds-panel .storySplit{width:100%;padding:0;display:block}
+.ds-app #research .eyebrow,.ds-app #about .eyebrow{font-size:.92rem;margin:0 0 .55rem}
+.ds-app #research h2,.ds-app #about h2{font-size:clamp(1.65rem,5vw,2.25rem);line-height:1.4}
+.ds-app #research .dr-headingrow{gap:.35rem;align-items:center}.ds-app #research .dr-intro{font-size:1rem;line-height:1.6;margin:.45rem 0 .5rem}.ds-app #research #dr-share{min-height:44px;padding:.45rem .85rem;border-radius:10px;margin-bottom:.6rem;font-size:.95rem}
+.ds-app #research .dr-edition{border-radius:12px;padding:13px 15px}.ds-app #research .dr-edition h3{font-size:1.18rem;margin:.35rem 0 .35rem}.ds-app #research .dr-edition p{font-size:1rem}
+.ds-app #research .dr-subhead{font-size:1.22rem;margin:1.25rem 0 .7rem}
+.ds-app #research .dr-top{gap:8px;grid-template-columns:1fr}
+.ds-app #research .dr-pick{display:grid;grid-template-columns:62px minmax(0,1fr) 16px;gap:4px 10px;align-items:center;padding:12px;border-radius:12px}
+.ds-app #research .dr-pick .dr-badge{grid-row:span 2;white-space:normal;text-align:center;font-size:.84rem;padding:.3rem .4rem}
+.ds-app #research .dr-pick h4{margin:0;font-size:1.1rem;line-height:1.45}
+.ds-app #research .dr-pick p{grid-column:2;font-size:.96rem;line-height:1.5;margin:0}
+.ds-app #research .dr-pick:after{content:"›";font-size:1.6rem;grid-column:3;grid-row:1/span 2;color:#286459;text-align:center}
+.ds-app #research .dr-decision{padding:10px 13px;margin-top:11px}.ds-app #research .dr-decision p{font-size:1rem;line-height:1.55}
+.ds-app #research .dr-filter{gap:6px}.ds-app #research .dr-filter button{font-size:.94rem;padding:.35rem .63rem;min-height:44px}
+.ds-app #research .dr-item{display:block;background:#fffefa;border:1px solid #dbe4db;border-radius:12px;margin:8px 0;padding:0;scroll-margin:16px}
+.ds-app #research .dr-item details{border:0!important}
+.ds-app #research .dr-item summary{min-height:60px;display:flex;gap:8px;padding:13px 14px;border:0;align-items:center;list-style:none}
+.ds-app #research .dr-item summary:after{content:"›";font-size:1.5rem;flex:none;color:var(--green);line-height:1}
+.ds-app #research .dr-item details[open] summary:after{content:"⌄"}
+.ds-app #research .dr-item summary::-webkit-details-marker{display:none}
+.ds-app .dr-story-head{flex:1;min-width:0}.ds-app #research .dr-story-head .dr-meta{font-size:.83rem;line-height:1.45;color:#4e6b61;display:flex;gap:7px;flex-wrap:wrap}.ds-app #research .dr-story-head h4{font-size:1.16rem;margin:5px 0 0;line-height:1.45}
+.ds-app #research .dr-story-body{padding:0 14px 12px}.ds-app #research .dr-story-body p{padding:0;font-size:1.04rem;line-height:1.68}.ds-app #research .dr-analysis{padding:.7rem .9rem;margin:.7rem 0}.ds-app #research .dr-links{margin-top:4px;font-size:.92rem}
+.ds-app #research .dr-research-note{font-size:.9rem}
+.ds-app #about .storyText{background:#fffefa;border:1px solid #d9e3d8;border-radius:14px;padding:17px}
+.ds-app #about .ds-concept-lead{font-size:1.13rem;line-height:1.62;margin:.65rem 0 1rem}
+.ds-app #about .ds-concept-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:0}
+.ds-app #about .ds-concept-flow article{padding:.7rem .55rem;background:#edf4e9;min-width:0;border:0;border-radius:8px}
+.ds-app #about .ds-concept-flow b{font-size:1rem}.ds-app #about .ds-concept-flow p{font-size:.93rem;line-height:1.45;margin:.35rem 0 0}
+.ds-app #about .ds-consent{background:#faf2e6;font-size:.96rem;padding:.7rem .8rem;margin-top:12px}
+.ds-app #about .ds-about-owner{font-size:.9rem;color:#506b5f;margin:.7rem 0 0}.ds-app #about .readingLinks{display:flex;gap:2px 13px;flex-wrap:wrap}.ds-app #about .lineLink{font-size:.94rem;margin:.3rem 0 0}
+.ds-app .ds-about-detail{background:#fffefa;border:1px solid #dbe4db!important;border-radius:12px;margin-top:10px;overflow:hidden}
+.ds-app .ds-about-detail>summary{padding:13px 15px;min-height:55px;display:flex;font-size:1.08rem;line-height:1.4}
+.ds-app .ds-about-detail>summary:after{font-size:1.4rem}
+.ds-app .ds-about-detail> :is(section,.feature){width:100%;margin:0;padding:17px!important;border:0;background:#fffefa}
+.ds-app .ds-about-detail .wrap{width:100%;padding:0}
+.ds-app .ds-about-detail .storySplit,.ds-app .ds-about-detail .eventRow,.ds-app .ds-about-detail .magazine{display:block;padding:0}
+.ds-app .ds-about-detail h2{font-size:1.4rem;line-height:1.5}
+.ds-app .ds-about-detail h3{font-size:1.16rem}
+.ds-app .ds-about-detail p{font-size:1rem;line-height:1.65}
+.ds-app .ds-about-detail .ds-stages{display:grid;grid-template-columns:1fr;gap:8px}
+.ds-app .ds-about-detail .ds-path-inner{width:100%;padding:0}
+.ds-app .ds-about-detail .tales,.ds-app .ds-about-detail .threeWays{grid-template-columns:1fr}
+.ds-app .ds-about-detail .cafe{display:none}
+.ds-app .ds-about-detail .paperBook{max-width:245px}.ds-app .ds-about-detail .feature{padding:18px;gap:18px}
+.ds-app .ds-about-detail .faq{width:100%;padding:12px!important}.ds-app .ds-about-detail .faq h2{display:none}
+.ds-app .ds-about-detail .faq summary{font-size:1.04rem;padding:.85rem .3rem}
+.ds-app .ds-about-detail .faq p{padding:0 .4rem .8rem}
+.ds-app dialog#editor{max-height:92dvh} .ds-app :is(dialog,#toast){z-index:40}
+.ds-app #toast{bottom:calc(var(--ds-tab-height) + 10px + env(safe-area-inset-bottom,0px))}
+@media(min-width:680px){
+ :root{--ds-edge:28px}
+ .ds-welcome{grid-template-columns:1fr 240px;padding:24px 30px}.ds-welcome img{height:160px}.ds-app .ds-welcome p{font-size:1.15rem}
+ .ds-action-card{padding:17px}.ds-write-primary{min-height:78px}.ds-methods button{min-height:78px;flex-direction:row;gap:10px;font-size:1.07rem}
+ .ds-shelf-card{padding:17px}.ds-app #research .dr-top{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .ds-app #research .dr-pick{display:block}.ds-app #research .dr-pick .dr-badge{margin-bottom:.6rem}.ds-app #research .dr-pick h4{font-size:1.16rem}.ds-app #research .dr-pick p{margin-top:.45rem}.ds-app #research .dr-pick:after{display:none}
+}
+@media(max-width:375px){:root{--ds-edge:12px}.ds-app .mast{width:calc(100% - 24px);height:64px}.ds-app .brand{font-size:1.27rem}.ds-app .brand svg{width:36px;height:36px}.ds-app .mine{padding:0 8px;font-size:.89rem}.ds-app .mine .i{display:none}.ds-welcome{grid-template-columns:minmax(0,1fr) 96px;padding:13px}.ds-welcome img{height:115px}.ds-app .ds-welcome h1{font-size:1.5rem}.ds-app .ds-welcome p{font-size:.94rem}.ds-methods button{font-size:.91rem}.ds-shelf-card{grid-template-columns:34px minmax(0,1fr) auto;padding:10px;gap:7px}.ds-shelf-icon{width:34px;height:34px}.ds-app nav.ds-tabs a{font-size:.9rem}}
+:root.large body.ds-app{--ds-tab-height:84px}
+:root.large .ds-app .mast{height:auto;min-height:72px;padding:9px 0;flex-wrap:wrap}
+:root.large .ds-app nav.ds-tabs a{min-height:73px}
+@media(max-width:440px){:root.large .ds-welcome{grid-template-columns:minmax(0,1fr) 92px}:root.large .ds-welcome img{height:116px}:root.large .ds-app .brand{font-size:1.18rem}:root.large .ds-app .brand svg{width:34px;height:34px}:root.large .ds-app .mine{font-size:.85rem;padding:0 7px}:root.large .ds-app .mine .i{display:none}:root.large .ds-app #about .ds-concept-flow{grid-template-columns:1fr}:root.large .ds-app #about .ds-concept-flow article{display:flex;gap:10px;align-items:center}:root.large .ds-app #about .ds-concept-flow p{margin:0}}
+@media (max-height:500px) and (orientation:landscape){.ds-app nav.ds-tabs a{min-height:48px;flex-direction:row}.ds-app nav.ds-tabs a .i{width:22px;height:22px}:root{--ds-tab-height:58px}}

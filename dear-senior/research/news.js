@@ -16,11 +16,12 @@
    const filter=type=>{let count=0;Array.from($('dr-items').children).forEach((n,i)=>{n.hidden=type!=='전체'&&items[i].category!==type;if(!n.hidden)count++});for(const b of $('dr-filter').children)b.setAttribute('aria-pressed',String(type===b.textContent));$('dr-count').textContent='('+count+'건)'};
    items.forEach((item,i)=>{
     const art=el('article','dr-item');art.id='dr-case-'+(i+1);
-    const meta=el('div','dr-meta',String(i+1).padStart(2,'0')+' · '+item.category);meta.append(el('small','',item.regions.join(' · ')),el('small','',item.status));
-    const body=el('div');const analysis=el('p','dr-analysis');analysis.append(el('b','','핵심 메시지'),document.createTextNode(item.action));
+    const details=el('details'),summary=el('summary'),head=el('div','dr-story-head');
+    const meta=el('div','dr-meta');meta.append(el('span','',String(i+1).padStart(2,'0')+' · '+item.category),el('span','',item.regions.join(' · ')),el('span','',item.status));head.append(meta,el('h4','',item.title));summary.append(head);
+    const body=el('div','dr-story-body');const analysis=el('p','dr-analysis');analysis.append(el('b','','핵심 메시지'),document.createTextNode(item.action));
     const links=el('div','dr-links');links.append(el('span','',item.source+' · '+item.dateLabel),source(item));if(item.support)links.append(source(item,true));
-    body.append(el('h4','',item.title),el('p','',item.fact),analysis,links);art.append(meta,body);$('dr-items').append(art);
-    if(i<3){const a=anchor('#'+art.id,'','dr-pick');a.append(el('span','dr-badge','TOP '+(i+1)+' · '+item.regions.join(' · ')),el('h4','',item.title),el('p','',item.brief));a.addEventListener('click',()=>filter('전체'));$('dr-top').append(a)}
+    body.append(el('p','',item.fact),analysis,links);details.append(summary,body);art.append(details);$('dr-items').append(art);
+    if(i<3){const a=anchor('#'+art.id,'','dr-pick');a.append(el('span','dr-badge','TOP '+(i+1)+' · '+item.regions.join(' · ')),el('h4','',item.title),el('p','',item.brief));a.addEventListener('click',()=>{filter('전체');details.open=true;requestAnimationFrame(()=>art.scrollIntoView({block:'start'}))});$('dr-top').append(a)}
    });
    for(const type of ['전체',...types]){if(type!=='전체'&&!items.some(i=>i.category===type))continue;const b=el('button','',type);b.type='button';b.setAttribute('aria-controls','dr-items');b.addEventListener('click',()=>filter(type));$('dr-filter').append(b)}
    filter('전체');
@@ -39,7 +40,7 @@
    $('dr-share').href=dateLink(row.date);$('dr-share').textContent='이 날짜의 이야기 링크';$('dr-share').hidden=false;
    $('dr-latest').href='?'+ '#research';$('dr-latest').hidden=row.date===rows[0].date;
    list(issue.items);$('dr-content').hidden=false;$('dr-loading').hidden=true;
-   if(/^#dr-case-\d+$/.test(location.hash))requestAnimationFrame(()=>$(location.hash.slice(1))?.scrollIntoView());
+   if(/^#dr-case-\d+$/.test(location.hash)){const art=$(location.hash.slice(1));if(art){art.querySelector('details').open=true;requestAnimationFrame(()=>art.scrollIntoView({block:'start'}))}}
  }
  main().catch(()=>{$('dr-loading').replaceChildren('이야기를 불러오지 못했습니다. ',anchor(location.href,'다시 시도','link'))});
 })();

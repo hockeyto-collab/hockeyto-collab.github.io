@@ -8,8 +8,10 @@
 <title>디어 시니어 | 사단법인 시니어라이프</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='11' r='8' fill='%23e78c40'/%3E%3Cpath d='M2 14Q18 15 24 28Q30 15 46 14V33Q32 35 24 44Q12 35 2 33Z' fill='%23175a56'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="design.css?v=20261226-dear-research">
+<link rel="stylesheet" href="app-shell.css?v=1">
+<noscript><style>.ds-app .ds-panel[hidden]{display:block!important}.ds-app #ds-tabs{position:static!important}</style></noscript>
 </head>
-<body>
+<body class="ds-app">
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
  <symbol id="mark" viewBox="0 0 60 54"><circle cx="30" cy="12" r="9" fill="#e6853d"/><g fill="currentColor"><path d="M6 10c13 2 23 10 23 23v10C22 32 16 28 6 25Z"/><path d="M54 10C41 12 31 20 31 33v10c7-11 13-15 23-18Z"/><path d="M1 28q18 3 27 20C16 40 8 40 1 40Z"/><path d="M59 28Q41 31 32 48c12-8 20-8 27-8Z"/></g></symbol>
  <symbol id="pencil" viewBox="0 0 24 24"><path d="M15 5 19 9M4 20l5-1L21 7a2 2 0 0 0 0-3l-1-1a2 2 0 0 0-3 0L5 15zM13 21h9"/></symbol>
@@ -25,47 +27,36 @@
 <a class="skip" href="#main">본문 바로가기</a>
 <header id="top"><div class="wrap mast">
  <a class="brand" href="#top" aria-label="디어 시니어 첫 화면"><svg aria-hidden="true"><use href="#mark"/></svg><span>디어 시니어<small>사단법인 시니어라이프</small></span></a>
- <nav id="nav" aria-label="주 메뉴"><a href="#join">내 이야기 쓰기</a><a href="#neighbors">이야기 공동체</a><a href="#legacy">세대 잇기</a><a href="#meetings">모임과 행사</a><a href="#research">오늘의 이야기</a></nav>
- <div class="tools"><div class="sizeTools" role="group" aria-label="글자 크기"><button data-size="small" aria-pressed="false">작게</button><button data-size="normal" aria-pressed="true">보통</button><button data-size="large" aria-pressed="false">크게</button></div>
+ <nav id="nav" aria-label="편의 메뉴"><p class="ds-tools-title">읽기 편한 글자 크기</p><div class="sizeTools" role="group" aria-label="글자 크기"><button data-size="small" aria-pressed="false">작게</button><button data-size="normal" aria-pressed="true">보통</button><button data-size="large" aria-pressed="false">크게</button></div><a href="#join">내 이야기</a><a href="#research">오늘의 이야기</a><a href="#about">디어 시니어 소개</a></nav>
+ <div class="tools">
  <button class="mine" id="mine"><svg class="i" aria-hidden="true"><use href="#folder"/></svg>내 책장<span id="hasDraft" hidden></span></button>
  <button class="square" id="toggle" type="button" aria-label="메뉴 열기" aria-controls="nav" aria-expanded="false"><svg class="i"><use href="#menu"/></svg></button></div>
 </div></header>
-<main id="main">
- <section class="hero" aria-labelledby="headline">
-  <img class="painting" alt="바다가 내려다보이는 테라스에서 손으로 이야기를 적는 여성의 수채화" src="media/coast.webp" fetchpriority="high">
-  <div class="wrap heroWrap"><div class="lead">
-   <div class="script" lang="en">Dear Senior<svg viewBox="0 0 66 16" aria-hidden="true"><path d="M2 10Q30 3 63 7M13 14Q33 8 58 9"/></svg></div>
-   <h1 id="headline">당신의 이야기를<br>들려주세요<span>.</span></h1>
-   <p>오늘 있었던 일, 문득 떠오른 생각.<br>한두 줄도 좋습니다. 편하게 적어 보세요.</p>
-   <div class="cta"><button class="btn primary" data-write="text"><svg class="i" aria-hidden="true"><use href="#pencil"/></svg>내 이야기 쓰기</button>
-   <a class="btn ivory" href="#about">디어 시니어 소개</a><a class="btn ivory ds-hero-research" href="#research">오늘의 이야기</a></div>
-  </div></div>
- </section>
- <section class="storyArea" id="about">
-  <div class="wrap storySplit">
-   <div class="storyText">
-   <div class="eyebrow">디어 시니어 소개</div>
-   <h2>한 사람의 이야기가<br>세대의 유산이 된다.</h2>
-   <p class="ds-concept-lead">기억을 기록하고, 이야기를 나누며, 다음 세대의 자산으로 잇는 시니어 스토리 플랫폼.</p>
-   <div class="ds-concept-flow" aria-label="기록, 공감, 전승"><article><b>01 · 기록</b><p>직접 쓰기 · 사진 · 음성</p></article><article><b>02 · 공감</b><p>편집 · 매거진 · 모임</p></article><article><b>03 · 전승</b><p>가족 이야기책 · 동네 역사 · 세대 공동창작</p></article></div>
-   <p class="ds-consent"><strong>동의가 먼저입니다.</strong> 내 책장에 저장한 글은 공개되지 않으며, 게재·편집·사진·이름·행사 참여는 글쓴이와 상의합니다.</p>
-   <p>사단법인 시니어라이프의 2027년 주력 사업입니다. 첫 월급의 기억부터 오늘의 취미까지, 한두 줄의 이야기에서 시작합니다.</p>
-   <div class="readingLinks"><button class="lineLink" id="inspire"><svg class="i"><use href="#pencil"/></svg>첫 문장이 떠오르지 않는다면</button>
-   <a class="lineLink" href="https://hockeyto-collab.github.io/slb.github.io/publication.html#senior-life-research"><svg class="i" aria-hidden="true"><use href="#book"/></svg>라이프 디자인 연구 살펴보기</a></div>
-   </div>
-   <div class="feature">
-    <article class="paperBook">
-     <div class="coverTop"><small>시니어라이프</small><em lang="en">Dear Senior</em></div>
-     <div class="coverName">디어 시니어</div>
-     <div class="coverPic"></div>
-     <div class="caption">처음 혼자 떠난 바다</div>
-     <div class="coverFoot">삶을 기록하는 매거진(전자책)</div>
-    </article>
-    <button class="btn ivory" id="seeSample"><svg class="i"><use href="#book"/></svg>예시 원고 읽기</button>
-   </div>
-  </div>
- </section>
- <section id="research" class="ds-research" aria-labelledby="dr-heading"><div class="wrap">
+<main id="main" class="ds-app-main">
+<div id="ds-panel-write" class="ds-panel" data-panel="write" aria-labelledby="headline">
+<section class="ds-write-home" aria-labelledby="headline">
+ <div class="ds-welcome"><div class="ds-welcome-copy"><span class="ds-kicker">나의 작은 기록</span><h1 id="headline">오늘, 어떤 이야기를<br>남길까요?</h1><p>한두 줄도 좋아요. 오늘의 기억을 남겨 보세요.</p></div><img alt="바닷가에서 편하게 이야기를 적는 수채화" src="media/coast.webp" width="180" height="150" fetchpriority="high"></div>
+ <div id="join">
+   <section id="write" aria-labelledby="choose" class="ds-action-card">
+    <h2 id="choose" class="ds-sr-only">내 이야기 쓰기</h2>
+    <button class="ds-write-primary" type="button" data-write="text"><svg class="i" aria-hidden="true"><use href="#pencil"/></svg><span>내 이야기 쓰기<small>지금 바로 시작하기</small></span><span class="ds-chevron" aria-hidden="true">›</span></button>
+    <p class="ds-action-label">편한 방법으로 기록하세요.</p>
+    <div class="ds-methods">
+     <button id="speakStart" type="button"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></svg><span>말로 쓰기</span></button>
+     <button data-write="photo" type="button"><svg class="i" aria-hidden="true"><use href="#photo"/></svg><span>사진 올리기</span></button>
+     <button data-write="file" type="button"><svg class="i" aria-hidden="true"><use href="#page"/></svg><span>파일 첨부</span></button>
+    </div>
+    <div class="ds-small-actions"><button class="link" id="pickTopic" type="button">글감 고르기</button><button class="link" id="helpMail" type="button">편집자 문의</button></div>
+   </section>
+   <section class="ds-shelf-card">
+    <div class="ds-shelf-icon"><svg class="i" aria-hidden="true"><use href="#folder"/></svg></div>
+    <div><h3>내 책장</h3><p id="shelfHint" class="hint">이 브라우저에 임시 저장한 글을 이어 쓸 수 있습니다.</p></div>
+    <button class="btn ivory small" id="shelfOpen" type="button">열기 <span aria-hidden="true">›</span></button>
+   </section>
+   <div class="ds-home-note"><p><strong>내가 동의한 이야기만 공개합니다.</strong> 임시 저장한 글은 이 브라우저에만 남습니다.</p><a href="#ds-process" class="link">글을 쓰면 어떻게 되나요?</a><button data-app-privacy type="button" class="link">개인정보 안내</button></div>
+ </div>
+</section></div>
+<div id="ds-panel-stories" class="ds-panel" data-panel="stories" aria-labelledby="dr-heading" hidden> <section id="research" class="ds-research" aria-labelledby="dr-heading"><div class="wrap">
   <div class="eyebrow">국내외 실제 삶의 이야기 · 한국어 요약</div>
   <div class="dr-headingrow"><div><h2 id="dr-heading">디어 시니어 오늘의 스토리 10</h2><p class="dr-intro">우리가 함께 읽고 싶은 실제 사람들의 삶, 도전, 관계와 나눔의 이야기를 매일 열 편 소개합니다.</p></div><a href="?date=20261226#research" class="btn ivory small" id="dr-share" hidden>오늘자 고정 링크</a></div>
   <div id="dr-loading" role="status">오늘의 이야기를 불러오는 중입니다.</div>
@@ -79,9 +70,33 @@
   <div id="dr-archive" hidden><h3 class="dr-subhead">날짜별 이야기</h3><ul id="dr-dates"></ul><button id="dr-more" class="btn ivory small" hidden>이전 이야기 더 보기</button></div>
   <noscript><p>자바스크립트를 켜면 이야기를 읽을 수 있습니다. <a class="link" href="research/20261226.json">첫호 원본 데이터</a></p></noscript>
   <p class="dr-research-note">공개 기사·인터뷰에 나온 실제 이야기의 한국어 요약입니다. 원문은 각 출처에서 확인할 수 있습니다. 디어 시니어 참여자의 비공개 원고·사진·연락처와는 별도입니다.</p>
- </div></section>
- <div id="join">
- <section class="ds-path" id="ds-process" aria-labelledby="ds-process-title">
+ </div></section></div>
+<div id="ds-panel-about" class="ds-panel" data-panel="about" aria-label="디어 시니어 소개" hidden> <section class="storyArea" id="about">
+  <div class="wrap storySplit">
+   <div class="storyText">
+   <div class="eyebrow">디어 시니어 소개</div>
+   <h2>한 사람의 이야기가<br>세대의 유산이 된다.</h2>
+   <p class="ds-concept-lead">기억을 기록하고, 이야기를 나누며, 다음 세대의 자산으로 잇는 시니어 스토리 플랫폼.</p>
+   <div class="ds-concept-flow" aria-label="기록, 공감, 전승"><article><b>01 · 기록</b><p>직접 쓰기 · 사진 · 음성</p></article><article><b>02 · 공감</b><p>편집 · 매거진 · 모임</p></article><article><b>03 · 전승</b><p>가족 이야기책 · 동네 역사 · 세대 공동창작</p></article></div>
+   <p class="ds-consent"><strong>동의가 먼저입니다.</strong> 내 책장에 저장한 글은 공개되지 않으며, 게재·편집·사진·이름·행사 참여는 글쓴이와 상의합니다.</p>
+   <p class="ds-about-owner">사단법인 시니어라이프 · 2027년 주력 사업</p>
+   <div class="readingLinks"><button class="lineLink" id="inspire"><svg class="i"><use href="#pencil"/></svg>첫 문장이 떠오르지 않는다면</button>
+   <a class="lineLink" href="https://hockeyto-collab.github.io/slb.github.io/publication.html#senior-life-research"><svg class="i" aria-hidden="true"><use href="#book"/></svg>라이프 디자인 연구 살펴보기</a></div>
+   </div>
+   <details class="ds-about-detail ds-book-details"><summary><span>매거진 예시 읽기</span></summary><div class="feature">
+    <article class="paperBook">
+     <div class="coverTop"><small>시니어라이프</small><em lang="en">Dear Senior</em></div>
+     <div class="coverName">디어 시니어</div>
+     <div class="coverPic"></div>
+     <div class="caption">처음 혼자 떠난 바다</div>
+     <div class="coverFoot">삶을 기록하는 매거진(전자책)</div>
+    </article>
+    <button class="btn ivory" id="seeSample"><svg class="i"><use href="#book"/></svg>예시 원고 읽기</button>
+   </div></details>
+  </div>
+ </section>
+<div class="ds-about-list">
+<details class="ds-about-detail" ><summary><span>글쓰기와 편집·게재 절차</span></summary> <section class="ds-path" id="ds-process" aria-labelledby="ds-process-title">
   <div class="ds-path-inner"><h2 class="ds-path-question" id="ds-process-title">글을 쓰면 어떻게 되나요?</h2>
   <ol class="ds-stages" role="list">
    <li><span class="ds-index" aria-hidden="true">1</span><div><strong>내 이야기 쓰기</strong><p>임시 저장한 글은 <span>‘내 책장’에만 남습니다.</span></p></div></li>
@@ -90,38 +105,22 @@
    <li><span class="ds-index" aria-hidden="true">4</span><div><strong>매거진(전자책) 발행</strong><p>선정된 글은 동의를 받아 <span>글평과 함께 싣습니다.</span></p></div></li>
    <li><span class="ds-index" aria-hidden="true">5</span><div><strong>오프라인 세미나</strong><p>필자와 독자가 만나 <span>이야기를 나눌 예정입니다.</span></p></div></li>
   </ol></div>
- </section>
- <section class="wrap participate" id="write" aria-labelledby="choose">
-  <h2 id="choose">내 이야기 쓰기</h2>
-  <p class="mainSub">일기나 편지, 사진 한 장에 덧붙인 글도 좋아요. 주제와 형식은 자유입니다.</p>
-  <p class="storyLength"><strong>한 편에 A4 3장 이내</strong><span>직접 쓸 때는 공백 포함 4,500자 이내</span></p>
-  <div class="methods">
-   <button data-write="text"><span class="art journal"></span><span><strong>직접 쓰기</strong><span>글감을 고르거나<br>말로 글을 써 보세요.</span></span></button>
-   <button data-write="file"><span class="art docs"></span><span><strong>파일 첨부하기</strong><span>미리 써 둔 한글, 워드,<br>PDF 원고를 올려 보세요.</span></span></button>
-   <button data-write="photo"><span class="art photos"></span><span><strong>사진으로 올리기</strong><span>손글씨를 찍거나<br>앨범에서 골라 주세요.</span></span></button>
-  </div>
-  <div class="questionStrip"><button class="link" id="pickTopic">마중물 질문 고르기</button><button class="link" id="speakStart">말로 글쓰기</button><button class="link" id="helpMail">편집자에게 문의</button></div>
-  <div class="shelfArea"><div><h3>내 책장</h3><p class="hint" id="shelfHint">이 브라우저에 임시 저장한 글을 이어 쓸 수 있습니다.</p></div>
-   <button class="btn ivory small" id="shelfOpen">책장 열기</button></div>
-  <p class="notice">저장한 글을 보내려면 ‘내 책장’에서 <strong>‘편집자에게 보내기’</strong>를 누르세요. 글과 첨부파일이 함께 전달됩니다.</p>
- </section>
- </div>
- <section id="neighbors" class="neighborArea"><div class="wrap">
+ </section></details>
+<details class="ds-about-detail" ><summary><span>이야기 공동체와 예시 글</span></summary> <section id="neighbors" class="neighborArea"><div class="wrap">
   <div class="eyebrow">이야기 공동체</div><h2>누군가의 기억에 내 마음을 보탭니다.</h2>
   <p class="introSmall">먼저 읽어 볼 수 있는 예시 세 편입니다. 마음에 닿은 글에 ‘공감해요’를 눌러 주세요.</p>
   <div class="tales" id="stories"></div><p class="hint" id="likeStatus" role="status"></p>
   <p class="hint">편집자에게 보낸 글은 이곳에 바로 공개되지 않습니다. 필자와 따로 상의한 글만 소개합니다.</p>
- </div></section>
-
- <section class="wrap legacy" id="legacy">
+ </div></section></details>
+<details class="ds-about-detail" ><summary><span>세대 잇기</span></summary> <section class="wrap legacy" id="legacy">
   <div class="eyebrow">세대 간 자산화</div><h2>한 사람의 기록이 다음 세대로</h2>
   <p class="introSmall">필자가 동의한 이야기로 가족과 이웃, 청년 세대를 잇는 세 가지 작업을 준비합니다.</p>
   <div class="threeWays">
    <article><h3>우리 가족 이야기책</h3><p>부모님의 옛 사진에 자녀의 질문을 더합니다. 평소에 묻지 못했던 첫 직장 이야기와 가족의 추억을 한 권으로 엮습니다.</p></article>
    <article><h3>우리 동네 현대사</h3><p>사라진 시장과 골목, 학교 앞 문방구를 기억하는 사람들의 글과 사진을 모아 동네의 변화를 보여 주는 기록으로 남깁니다.</p></article>
    <article><h3>청년 세대와의 창작 협업</h3><p>청년 창작자가 글쓴이를 만나 한 장면을 고릅니다. 함께 정한 이야기를 웹툰과 오디오북, 한 곡의 음악으로 만듭니다.</p></article>
-  </div></section>
- <section id="magazine" class="wrap magazine">
+  </div></section></details>
+<details class="ds-about-detail" ><summary><span>매거진 발행</span></summary> <section id="magazine" class="wrap magazine">
   <div><div class="eyebrow">매거진(전자책) 발행 계획</div><h2>보내 주신 글은<br>이렇게 이어집니다.</h2>
   <p>홈페이지에 글을 올리면 어떤 과정을 거쳐 독자와 만날까요?</p>
   <button class="btn primary" data-write="text"><svg class="i"><use href="#pencil"/></svg>내 이야기 쓰기</button></div>
@@ -131,8 +130,8 @@
    <li><h3>매거진(전자책) 발행</h3><p>짧은 웹툰이나 요약으로 이야기를 열고 원문을 싣습니다. 웰다잉, 라이프 디자인, 시니어 트렌드 관점의 글이나 사연에 맞춰 만든 AI 음악, LP 선곡도 곁들일 예정입니다.</p></li>
    <li><h3>오프라인 세미나</h3><p>매거진(전자책)을 발행한 뒤 필자가 직접 자신의 이야기를 들려주고, 독자와 함께 음악을 들으며 대화를 나눌 예정입니다.</p></li>
   </ol>
- </section>
- <section id="meetings" class="events">
+ </section></details>
+<details class="ds-about-detail" ><summary><span>모임과 행사</span></summary> <section id="meetings" class="events">
  <div class="wrap eventRow"><div class="cafe"><img alt="햇빛 아래 놓인 턴테이블과 커피잔을 그린 수채화" src="media/cafe.webp" loading="lazy"></div>
  <div><div class="eyebrow">사단법인 시니어라이프</div>
  <h2>2027년 모임과 행사</h2>
@@ -142,8 +141,8 @@
  <h3>오프라인 세미나 <small>기획 중</small></h3>
  <p>매거진(전자책) 발행 후 필자가 글을 소개하고 독자와 대화를 나눌 예정입니다. 생중계와 공공·민간기관 제휴도 검토합니다.</p>
  </div></div>
- </section>
- <section class="wrap faq" id="faq"><h2>자주 묻는 질문</h2>
+ </section></details>
+<details class="ds-about-detail" ><summary><span>자주 묻는 질문</span></summary> <section class="wrap faq" id="faq"><h2>자주 묻는 질문</h2>
  <details><summary>회원이나 작가가 아니어도 참여할 수 있나요?</summary><p>네. 누구나 참여할 수 있습니다. 내 생각이나 경험을 편한 말투로 적어 주세요. 제목은 비워 두셔도 됩니다.</p></details>
  <details><summary>얼마나 써야 하나요? 정해진 형식이 있나요?</summary><p>한두 줄이면 충분합니다. 주제와 형식은 자유입니다. 한 편은 A4 3장 이내로 부탁드립니다. 글씨 크기와 줄 간격에 따라 쪽수가 달라지므로, 홈페이지에 직접 쓰거나 말로 입력할 때는 공백 포함 4,500자까지 받습니다. 제목은 세지 않습니다.</p><p>더 긴 글도 ‘내 책장’에 그대로 임시 저장할 수 있습니다. 첨부 문서나 손글씨 사진 속 글은 자동으로 세지 않으니 보내기 전에 분량을 확인해 주세요.</p></details>
  <details><summary>손글씨 사진은 어떻게 준비하나요?</summary><p>글이 있는 종이를 평평하게 두고 밝은 곳에서 한 장씩, 위에서 수직으로 찍어 주세요. 모서리가 모두 보이고 글씨가 선명한지 확인한 다음 읽을 순서대로 올려 주세요. <span class="localOcr">현재는 사진 원본만 저장할 수 있으며 자동 글자 인식은 준비 중입니다.</span></p></details>
@@ -154,12 +153,18 @@
  <details><summary>실명은 공개되나요? 회원 가입도 되나요?</summary><p>실명과 전화번호 또는 이메일은 편집자의 확인과 회신을 위해 받습니다. 매거진(전자책)에 쓸 이름은 게재 전에 따로 정합니다. 전송할 때 회원 가입 안내를 선택하면 담당자가 절차를 안내합니다. 원고를 보내는 것만으로 가입되지는 않습니다.</p></details>
  <details><summary>원고를 보내면 바로 공개되나요?</summary><p>게재 전에 필자와 상의하는 방식으로 준비하고 있습니다. 이름 대신 필명을 쓸 수 있고, 세미나와 방송 참여 여부도 별도로 정합니다. 다른 사람의 글이나 사진을 사용할 때는 먼저 허락을 받아 주세요.</p></details>
  <details><summary>편집자에게 직접 연락하고 싶어요.</summary><p>접수번호가 있으면 함께 알려 주세요. 편집자 이메일은 <a class="link" href="mailto:hockeyto@gmail.com">hockeyto@gmail.com</a>입니다. <button id="askMail" class="link">문의 메일 쓰기</button></p></details>
- </section>
+ </section></details>
+</div></div>
 </main>
 <footer><div class="wrap foot">
  <div><div class="brand"><svg aria-hidden="true"><use href="#mark"/></svg>디어 시니어</div><p>사단법인 시니어라이프</p></div>
- <div class="footActions"><a href="https://hockeyto-collab.github.io/slb.github.io/">시니어라이프비즈니스 홈페이지</a><a href="#research">오늘의 이야기</a><a href="#faq">자주 묻는 질문</a><a href="https://dear-senior-life.hockeychoi.chatgpt.site/editor">편집실 로그인</a><button id="privacyBtn">원고와 개인정보 안내</button><a href="#top">맨 위로</a></div>
+ <div class="footActions"><a href="https://hockeyto-collab.github.io/slb.github.io/">시니어라이프비즈니스 홈페이지</a><a href="#research">오늘의 이야기</a><a href="#faq">자주 묻는 질문</a><a href="https://dear-senior-life.hockeychoi.chatgpt.site/editor">편집실 로그인</a><button id="privacyBtn">원고와 개인정보 안내</button><a href="#about">맨 위로</a></div>
 </div></footer>
+<nav class="ds-tabs" id="ds-tabs" aria-label="주 화면">
+ <a data-view="write" href="#join" aria-current="page"><svg class="i" aria-hidden="true"><use href="#pencil"/></svg><span>내 이야기</span></a>
+ <a data-view="stories" href="#research"><svg class="i" aria-hidden="true"><use href="#book"/></svg><span>오늘의 이야기</span></a>
+ <a data-view="about" href="#about"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 10v7M12 7h.01"/></svg><span>소개</span></a>
+</nav>
 <dialog id="popup" aria-labelledby="popTitle"><div class="popTop"><h2 id="popTitle"></h2><button class="square exit" aria-label="닫기" data-close><svg class="i"><use href="#close"/></svg></button></div><div class="popBody" id="popBody"></div></dialog>
 <dialog id="editor" aria-labelledby="edTitle">
  <div class="popTop"><h2 id="edTitle">내 이야기 쓰기</h2><button class="square exit" id="edClose" aria-label="원고 닫기"><svg class="i"><use href="#close"/></svg></button></div>
@@ -216,6 +221,7 @@
 <script src="email.js?v=3"></script>
 <script src="app.js?v=4"></script>
 <script src="voice.js?v=3"></script>
-<script defer src="research/news.js?v=20261226-story"></script>
+<script defer src="app-shell.js?v=1"></script>
+<script defer src="research/news.js?v=20261226-app"></script>
 </body>
 </html>

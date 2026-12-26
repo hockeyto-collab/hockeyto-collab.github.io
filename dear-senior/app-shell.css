@@ -39,7 +39,7 @@ body.ds-app{background:#f8faf6;padding-bottom:calc(var(--ds-tab-height) + env(sa
 .ds-shelf-card .btn{min-height:44px;font-size:.98rem;white-space:nowrap;padding:8px 10px;border-radius:10px}
 .ds-home-note{padding:12px 4px 0;color:#40574a;display:flex;flex-wrap:wrap;gap:0 15px;align-items:center}
 .ds-home-note p{font-size:.9rem;line-height:1.55;flex-basis:100%}.ds-home-note p strong{color:#1a4e42}
-.ds-app nav.ds-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:fixed;left:0;right:0;top:auto;bottom:0;width:min(100%,920px);margin:0 auto;padding:5px 8px calc(5px + env(safe-area-inset-bottom,0px));z-index:20;gap:3px;background:#fffefa;border:1px solid #dce5db;border-bottom:0;border-radius:16px 16px 0 0;box-shadow:0 -6px 18px #18362b0d}
+.ds-app nav.ds-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:fixed;left:0;right:0;top:auto;bottom:0;width:min(100%,920px);margin:0 auto;padding:5px 8px calc(5px + env(safe-area-inset-bottom,0px));z-index:20;gap:3px;background:#fffefa;border:1px solid #dce5db;border-bottom:0;border-radius:16px 16px 0 0;box-shadow:0 -6px 18px #18362b0d}
 .ds-app nav.ds-tabs a{position:relative;display:flex;min-width:0;min-height:65px;flex-flow:column;align-items:center;justify-content:center;gap:4px;border:0;padding:2px 4px;font-size:.96rem;line-height:1.25;font-weight:700;color:#516c62;border-radius:11px;text-align:center;letter-spacing:-.04em;white-space:normal}
 .ds-app nav.ds-tabs a:after{display:none;content:none}
 .ds-app nav.ds-tabs a .i{width:26px;height:26px;stroke-width:1.7}
@@ -111,3 +111,9 @@ body.ds-app{background:#f8faf6;padding-bottom:calc(var(--ds-tab-height) + env(sa
 :root.large .ds-app nav.ds-tabs a{min-height:73px}
 @media(max-width:440px){:root.large .ds-welcome{grid-template-columns:minmax(0,1fr) 92px}:root.large .ds-welcome img{height:116px}:root.large .ds-app .brand{font-size:1.18rem}:root.large .ds-app .brand svg{width:34px;height:34px}:root.large .ds-app .mine{font-size:.85rem;padding:0 7px}:root.large .ds-app .mine .i{display:none}:root.large .ds-app #about .ds-concept-flow{grid-template-columns:1fr}:root.large .ds-app #about .ds-concept-flow article{display:flex;gap:10px;align-items:center}:root.large .ds-app #about .ds-concept-flow p{margin:0}}
 @media (max-height:500px) and (orientation:landscape){.ds-app nav.ds-tabs a{min-height:48px;flex-direction:row}.ds-app nav.ds-tabs a .i{width:22px;height:22px}:root{--ds-tab-height:58px}}
+
+/* Fixed, direct navigation back to the parent site, independent of history. */
+.ds-app nav.ds-tabs .ds-home-tab{color:#1c5b50;border-left:1px solid #dce5db;border-radius:0 11px 11px 0}
+.ds-app nav.ds-tabs .ds-home-tab .i{stroke-width:2}
+.ds-app #nav .ds-menu-return{font-weight:750;color:#145b53}
+@media(max-width:375px){.ds-app nav.ds-tabs a{font-size:.88rem;padding-inline:1px}}

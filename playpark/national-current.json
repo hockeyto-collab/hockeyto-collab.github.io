@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "edition": "2026년 12월호 전국판",
-  "pages": 86,
+  "pages": 88,
   "basePages": 72,
-  "pdf": "files/PlayPark_Vol01_20270101.pdf",
-  "supplement": "files/PlayPark_Daily_20270101.pdf",
-  "latestStart": 85,
-  "latestEnd": 86,
-  "news": "news-2027-01-01.html"
+  "pdf": "files/PlayPark_Vol01_20270102.pdf",
+  "supplement": "files/PlayPark_Daily_20270102.pdf",
+  "latestStart": 87,
+  "latestEnd": 88,
+  "news": "news-2027-01-02.html"
 }
